@@ -1,0 +1,30 @@
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependências
+node_modules/
+vendor/
+
+# Build e cache
+dist/
+build/
+.cache/
+coverage/
+*.log
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Arquivos pessoais de agentes (não compartilhar)
+CLAUDE.local.md
+AGENTS.override.md
+.claude/settings.local.json
