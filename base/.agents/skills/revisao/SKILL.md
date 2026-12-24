@@ -1,6 +1,6 @@
 ---
-name: fluxo-revisao
-description: Revisa UX e segurança do código funcional, gera relatório priorizado em docs/reviews/ e aplica só as correções aprovadas. Use quando pedirem /fluxo-revisao, no fim de um marco ou antes de publicar.
+name: revisao
+description: Revisa UX e segurança do código funcional, gera relatório priorizado em docs/reviews/ e aplica só as correções aprovadas. Use quando pedirem /revisao, no fim de um marco ou antes de publicar.
 ---
 
 # UX e segurança

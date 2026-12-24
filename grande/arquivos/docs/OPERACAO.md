@@ -1,6 +1,6 @@
 # OPERACAO — ambientes, publicação e incidentes
 
-> Usado por `/fluxo-release` e `/fluxo-incidente`. Nenhuma senha aqui: só o lugar onde ela fica.
+> Usado por `/release` e `/incidente`. Nenhuma senha aqui: só o lugar onde ela fica.
 
 ## 1. Ambientes
 
@@ -12,7 +12,7 @@
 ## 2. Checklist de publicação
 
 - [ ] Etapas do marco aprovadas e CI verde
-- [ ] `/fluxo-revisao` sem item crítico aberto
+- [ ] `/revisao` sem item crítico aberto
 - [ ] Testado em homologação
 - [ ] `CHANGELOG.md` atualizado
 - [ ] Mudanças de banco compatíveis com a versão anterior

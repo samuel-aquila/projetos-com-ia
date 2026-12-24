@@ -1,6 +1,6 @@
 ---
-name: fluxo-sessao
-description: Fecha a sessão de trabalho — atualiza docs/SESSION.md com o feito e o próximo passo exato e faz commit, para outra conversa ou outra IA continuar. Use quando pedirem /fluxo-sessao, "salvar o progresso", antes de trocar de IA ou quando a conversa estiver longa.
+name: sessao
+description: Fecha a sessão de trabalho — atualiza docs/SESSION.md com o feito e o próximo passo exato e faz commit, para outra conversa ou outra IA continuar. Use quando pedirem /sessao, "salvar o progresso", antes de trocar de IA ou quando a conversa estiver longa.
 ---
 
 # Fechar a sessão

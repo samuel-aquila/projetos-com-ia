@@ -1,6 +1,6 @@
 ---
-name: fluxo-incidente
-description: Ajuda a responder a um problema em produção (triagem, rollback, correção urgente) e escreve o postmortem em docs/OPERACAO.md. Use quando pedirem /fluxo-incidente, "deu problema em produção", "o sistema caiu" ou para escrever um postmortem.
+name: incidente
+description: Ajuda a responder a um problema em produção (triagem, rollback, correção urgente) e escreve o postmortem em docs/OPERACAO.md. Use quando pedirem /incidente, "deu problema em produção", "o sistema caiu" ou para escrever um postmortem.
 ---
 
 # Incidente

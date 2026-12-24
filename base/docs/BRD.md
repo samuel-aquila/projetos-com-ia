@@ -1,9 +1,9 @@
 # BRD — Business Requirements Document (requisitos de negócio)
 
 > Responde **o quê** e **por quê**, na linguagem do cliente. Nada de tecnologia aqui.
-> Gerado por `/fluxo-analise`; aprovado por você e, se houver, pelo cliente.
+> Gerado por `/analise`; aprovado por você e, se houver, pelo cliente.
 
-**Status:** rascunho <!-- rascunho | aprovado em AAAA-MM-DD por <quem>. O /fluxo-tecnica só começa com "aprovado". -->
+**Status:** rascunho <!-- rascunho | aprovado em AAAA-MM-DD por <quem>. O /tecnica só começa com "aprovado". -->
 
 | Versão | Data | O que mudou | Aprovado por |
 |---|---|---|---|

@@ -10,9 +10,9 @@ Valem junto com tudo acima.
 | `CHANGELOG.md` | O que mudou em cada versão |
 | `.github/`, `scripts/verificar.sh` | Modelo de PR e CI |
 | `<modulo>/AGENTS.md` | Regras próprias de um módulo, se precisar |
-| `/fluxo-revisar-pr` | Outra conversa ou IA revisa o PR |
-| `/fluxo-release` | Prepara versão, changelog e rollback |
-| `/fluxo-incidente` | Problema em produção e postmortem |
+| `/revisar-pr` | Outra conversa ou IA revisa o PR |
+| `/release` | Prepara versão, changelog e rollback |
+| `/incidente` | Problema em produção e postmortem |
 
 - **Autonomia:** pare no fim de **toda etapa**. Uma etapa = uma branch = um PR.
 - **O merge é sempre do humano.** Você nunca faz merge, deploy em produção nem usa credencial de produção.

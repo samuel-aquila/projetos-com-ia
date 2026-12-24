@@ -1,12 +1,12 @@
 ---
-name: fluxo-tecnica
-description: A partir do BRD aprovado, faz perguntas técnicas, compara opções de stack e gera docs/TRD.md, docs/ARCH.md e os ADRs. Use quando pedirem /fluxo-tecnica ou depois que o BRD for aprovado.
+name: tecnica
+description: A partir do BRD aprovado, faz perguntas técnicas, compara opções de stack e gera docs/TRD.md, docs/ARCH.md e os ADRs. Use quando pedirem /tecnica ou depois que o BRD for aprovado.
 ---
 
 # Análise técnica → TRD.md
 
 **Portão:** leia o `**Status:**` do `docs/BRD.md`. Se não começar com "aprovado", pare, diga o que falta e
-sugira `/fluxo-analise`.
+sugira `/analise`.
 
 1. Leia `BRD.md`, `CONTEXT.md` e as preferências técnicas do humano.
 2. **Pergunte** em rodadas de até 10, com sugestão: onde vai rodar e quanto pode custar, banco de dados,
@@ -20,7 +20,7 @@ sugira `/fluxo-analise`.
 6. Crie um ADR para cada escolha relevante; no mínimo, a stack.
 7. Preencha "Stack" e a fase no `AGENTS.md`. Commit: `docs: TRD v0.1 (rascunho)`.
 8. Mostre um resumo e pergunte se o TRD está aprovado. **Só com o "sim":** mude o `**Status:**`, commit
-   `docs: TRD v1 aprovado` e `SESSION.md` com o próximo passo `/fluxo-ambiente`.
+   `docs: TRD v1 aprovado` e `SESSION.md` com o próximo passo `/ambiente`.
 
 ## Não faça
 

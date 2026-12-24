@@ -11,12 +11,12 @@
 2. Commit na branch: `feat(etapa-NN): <resumo>`.
 3. Peça autorização para o `git push` e para abrir o PR com o modelo de `.github/`.
 4. Acompanhe o CI. Vermelho: corrija na mesma branch.
-5. Marque "em revisão", sugira `/fluxo-revisar-pr NN` em **outra** conversa ou IA e entregue o roteiro
+5. Marque "em revisão", sugira `/revisar-pr NN` em **outra** conversa ou IA e entregue o roteiro
    "Como testar". **Pare aqui, em toda etapa.** O merge é do humano.
 
 **Depois da resposta**
 - **Ajustes:** corrija só o apontado, na mesma branch, e entregue de novo.
 - **Merge feito e etapa testada:** atualize a `main` local. Na próxima branch, marque "aprovada", registre o número
   do PR e atualize o `SESSION.md`.
-- **Fim do marco:** sugira `/fluxo-revisao` e depois `/fluxo-release`.
+- **Fim do marco:** sugira `/revisao` e depois `/release`.
 - **Deu muito errado:** proponha `git revert` por PR.

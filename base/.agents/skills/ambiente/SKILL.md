@@ -1,6 +1,6 @@
 ---
-name: fluxo-ambiente
-description: Prepara o computador para rodar o projeto — confere o que o TRD exige, instala o que falta com autorização, escreve docs/AMBIENTE.md e cria um teste de status dos serviços antes da codificação. Use quando pedirem /fluxo-ambiente, depois do TRD aprovado, ao trocar de computador ou quando o ambiente quebrar.
+name: ambiente
+description: Prepara o computador para rodar o projeto — confere o que o TRD exige, instala o que falta com autorização, escreve docs/AMBIENTE.md e cria um teste de status dos serviços antes da codificação. Use quando pedirem /ambiente, depois do TRD aprovado, ao trocar de computador ou quando o ambiente quebrar.
 ---
 
 # Preparar o ambiente
@@ -37,7 +37,7 @@ não estiver, pare e diga qual comando falta.
 9. Atualize `.env.example` e "Comandos do projeto" no `AGENTS.md`.
 10. Diga ao humano como conferir: "rode isto" e "abra este endereço", com o resultado esperado. **Pare e espere.**
 11. Com a confirmação: commit `chore: ambiente configurado`, tag `ponto-seguro-ambiente` e `SESSION.md` com o
-    próximo passo `/fluxo-plano`.
+    próximo passo `/plano`.
 
 ## Não faça
 

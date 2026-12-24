@@ -1,7 +1,7 @@
 # UX e segurança — definidas antes do resto
 
-> A parte 1 sai no `/fluxo-analise`, antes do BRD. A parte 2 sai no `/fluxo-tecnica`, antes da stack.
-> O `/fluxo-revisao` confere as duas em cada marco.
+> A parte 1 sai no `/analise`, antes do BRD. A parte 2 sai no `/tecnica`, antes da stack.
+> O `/revisao` confere as duas em cada marco.
 
 ## Parte 1 — o que precisa ser (sem tecnologia)
 

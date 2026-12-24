@@ -1,7 +1,7 @@
 # ARCH — arquitetura
 
 > Como o código está organizado e por quê. Atualizado quando a estrutura muda.
-> Preenchido primeiro por `/fluxo-tecnica`; depois, sempre que uma etapa criar pasta, camada ou padrão novo.
+> Preenchido primeiro por `/tecnica`; depois, sempre que uma etapa criar pasta, camada ou padrão novo.
 
 ## Visão geral
 

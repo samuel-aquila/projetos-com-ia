@@ -1,6 +1,6 @@
 ---
-name: fluxo-etapa
-description: Implementa as etapas do docs/PLAN.md com testes e versionamento, respeitando os pontos de parada do porte do projeto. Use quando pedirem /fluxo-etapa (com ou sem número), "próxima etapa", ou ao aprovarem ou reprovarem uma entrega.
+name: etapa
+description: Implementa as etapas do docs/PLAN.md com testes e versionamento, respeitando os pontos de parada do porte do projeto. Use quando pedirem /etapa (com ou sem número), "próxima etapa", ou ao aprovarem ou reprovarem uma entrega.
 ---
 
 # Codificação em etapas
@@ -33,7 +33,7 @@ description: Implementa as etapas do docs/PLAN.md com testes e versionamento, re
 ## Depois da resposta
 
 - **Aprovado:** marque as etapas e o marco "aprovado", commit `docs: marco vX.Y.Z aprovado`, tag local
-  `vX.Y.Z` e `SESSION.md`. Sugira `/fluxo-revisao` antes de publicar.
+  `vX.Y.Z` e `SESSION.md`. Sugira `/revisao` antes de publicar.
 - **Ajustes:** corrija só o que foi apontado, com commit `fix(etapa-NN): ...`, e entregue de novo.
 - **Deu muito errado:** proponha `git revert` ou voltar a um `ponto-seguro-*`; execute só com autorização.
 <!-- /pequeno -->

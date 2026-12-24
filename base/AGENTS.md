@@ -22,16 +22,16 @@
 
 | Arquivo | Para que serve | Quem atualiza |
 |---|---|---|
-| `docs/CONTEXT.md` | Visão geral, escopo, glossário | `/fluxo-analise` |
-| `docs/SESSION.md` | Onde paramos e próximo passo | `/fluxo-sessao` |
-| `docs/BRD.md` | Requisitos de negócio: o quê e por quê | `/fluxo-analise` |
-| `docs/TRD.md` | Requisitos técnicos: como | `/fluxo-tecnica` |
-| `docs/ARCH.md` | Arquitetura, pastas, camadas | `/fluxo-tecnica`, `/fluxo-etapa` |
-| `docs/AMBIENTE.md` | Como instalar e conferir o ambiente | `/fluxo-ambiente` (cria o arquivo) |
-| `docs/PLAN.md` | Marcos, etapas e status | `/fluxo-plano`, `/fluxo-etapa` |
+| `docs/CONTEXT.md` | Visão geral, escopo, glossário | `/analise` |
+| `docs/SESSION.md` | Onde paramos e próximo passo | `/sessao` |
+| `docs/BRD.md` | Requisitos de negócio: o quê e por quê | `/analise` |
+| `docs/TRD.md` | Requisitos técnicos: como | `/tecnica` |
+| `docs/ARCH.md` | Arquitetura, pastas, camadas | `/tecnica`, `/etapa` |
+| `docs/AMBIENTE.md` | Como instalar e conferir o ambiente | `/ambiente` (cria o arquivo) |
+| `docs/PLAN.md` | Marcos, etapas e status | `/plano`, `/etapa` |
 | `docs/decisions/` | Registro de decisões (ADR) | Toda decisão relevante |
-| `docs/reviews/` | Relatórios de UX e segurança | `/fluxo-revisao` |
-| `.agents/skills/` | Skills do projeto (fonte) | `/fluxo-skills` |
+| `docs/reviews/` | Relatórios de UX e segurança | `/revisao` |
+| `.agents/skills/` | Skills do projeto (fonte) | `/criar-skill` |
 | `.claude/skills/`, `.agents/workflows/` | Cópias geradas | **Nunca à mão**: `node scripts/sync-agentes.mjs` |
 
 ## Comandos do fluxo
@@ -40,15 +40,15 @@ Ordem: setup → análise → técnica → ambiente → plano → etapas → rev
 
 | Comando | O que faz |
 |---|---|
-| `/fluxo-setup` | Preenche a identidade do projeto e confere a estrutura |
-| `/fluxo-analise` | Perguntas sobre a ideia → `BRD.md` |
-| `/fluxo-tecnica` | Perguntas técnicas → `TRD.md`, `ARCH.md`, ADRs. Exige BRD aprovado |
-| `/fluxo-ambiente` | Confere e prepara o computador, com teste de status. Exige BRD e TRD aprovados |
-| `/fluxo-plano` | Divide o trabalho em marcos e etapas → `PLAN.md` |
-| `/fluxo-etapa` | Implementa, testa e versiona as etapas |
-| `/fluxo-revisao` | Revisão de UX e segurança |
-| `/fluxo-sessao` | Fecha a sessão e salva o contexto |
-| `/fluxo-skills` | Cria, instala ou ajusta skills |
+| `/setup` | Preenche a identidade do projeto e confere a estrutura |
+| `/analise` | Perguntas sobre a ideia → `BRD.md` |
+| `/tecnica` | Perguntas técnicas → `TRD.md`, `ARCH.md`, ADRs. Exige BRD aprovado |
+| `/ambiente` | Confere e prepara o computador, com teste de status. Exige BRD e TRD aprovados |
+| `/plano` | Divide o trabalho em marcos e etapas → `PLAN.md` |
+| `/etapa` | Implementa, testa e versiona as etapas |
+| `/revisao` | Revisão de UX e segurança |
+| `/sessao` | Fecha a sessão e salva o contexto |
+| `/criar-skill` | Cria, instala ou ajusta skills |
 
 No Codex, use `$nome` no lugar de `/nome`.
 
@@ -88,7 +88,7 @@ passar e você não conseguir resolver, ou se faltar uma decisão do humano.
 
 ## Comandos do projeto
 
-<!-- Preenchidos por /fluxo-ambiente e pela etapa 01. -->
+<!-- Preenchidos por /ambiente e pela etapa 01. -->
 - Instalar dependências: `<preencher>`
 - Rodar em desenvolvimento: `<preencher>`
 - Testes: `<preencher>`

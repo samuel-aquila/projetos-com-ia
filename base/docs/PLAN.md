@@ -1,6 +1,6 @@
 # PLAN — marcos e etapas
 
-> Gerado por `/fluxo-plano` a partir de BRD, TRD e ARCH. Executado por `/fluxo-etapa`.
+> Gerado por `/plano` a partir de BRD, TRD e ARCH. Executado por `/etapa`.
 > Status da etapa: pendente · em andamento · em teste · aprovada · bloqueada
 
 **Status do plano:** rascunho <!-- rascunho | aprovado em AAAA-MM-DD -->

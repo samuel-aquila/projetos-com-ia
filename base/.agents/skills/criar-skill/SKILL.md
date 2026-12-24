@@ -1,6 +1,6 @@
 ---
-name: fluxo-skills
-description: Cria uma skill nova, instala uma de terceiros com revisão de segurança ou ajusta uma existente, e sincroniza as cópias de cada ferramenta. Use quando pedirem /fluxo-skills, "criar uma skill", "instalar skill" ou "transformar isso em comando".
+name: criar-skill
+description: Cria uma skill nova, instala uma de terceiros com revisão de segurança ou ajusta uma existente, e sincroniza as cópias de cada ferramenta. Use quando pedirem /criar-skill, "criar uma skill", "instalar skill" ou "transformar isso em comando".
 ---
 
 # Gestão das skills

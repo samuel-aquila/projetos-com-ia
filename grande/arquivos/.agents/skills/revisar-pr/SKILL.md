@@ -1,6 +1,6 @@
 ---
-name: fluxo-revisar-pr
-description: Revisa o pull request de uma etapa contra o PLAN, os critérios de aceite, a arquitetura, os contratos e a segurança, e devolve achados priorizados. Use quando pedirem /fluxo-revisar-pr com o número ou a branch. Nunca revise código escrito nesta mesma conversa.
+name: revisar-pr
+description: Revisa o pull request de uma etapa contra o PLAN, os critérios de aceite, a arquitetura, os contratos e a segurança, e devolve achados priorizados. Use quando pedirem /revisar-pr com o número ou a branch. Nunca revise código escrito nesta mesma conversa.
 ---
 
 # Revisão de PR

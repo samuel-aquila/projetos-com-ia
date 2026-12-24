@@ -1,11 +1,11 @@
 ---
-name: fluxo-plano
-description: Transforma BRD, TRD e ARCH em um docs/PLAN.md com marcos e etapas pequenas, ordenadas e testáveis. Use quando pedirem /fluxo-plano, depois do ambiente pronto ou quando o escopo mudar.
+name: plano
+description: Transforma BRD, TRD e ARCH em um docs/PLAN.md com marcos e etapas pequenas, ordenadas e testáveis. Use quando pedirem /plano, depois do ambiente pronto ou quando o escopo mudar.
 ---
 
 # Divisão em etapas → PLAN.md
 
-**Portão:** BRD e TRD com status "aprovado". Se `docs/AMBIENTE.md` não existir, avise e sugira `/fluxo-ambiente`
+**Portão:** BRD e TRD com status "aprovado". Se `docs/AMBIENTE.md` não existir, avise e sugira `/ambiente`
 antes de continuar.
 
 ## Regras
@@ -23,7 +23,7 @@ antes de continuar.
    critérios de aceite.
 3. Mostre as tabelas, diga onde você vai parar para aprovação e pergunte: "Posso começar?"
 4. Com o "sim": status do plano "aprovado em AAAA-MM-DD", commit `docs: PLAN v1 aprovado`, tag
-   `ponto-seguro-antes-codigo` e `SESSION.md` com o próximo passo `/fluxo-etapa 01`.
+   `ponto-seguro-antes-codigo` e `SESSION.md` com o próximo passo `/etapa 01`.
 
 ## Replanejar
 

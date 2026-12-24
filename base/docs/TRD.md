@@ -1,9 +1,9 @@
 # TRD — Technical Requirements Document (requisitos técnicos)
 
-> Responde **como** o BRD será construído. Gerado por `/fluxo-tecnica` depois do BRD aprovado.
+> Responde **como** o BRD será construído. Gerado por `/tecnica` depois do BRD aprovado.
 > Toda escolha relevante aqui tem um ADR correspondente em `docs/decisions/`.
 
-**Status:** rascunho <!-- rascunho | aprovado em AAAA-MM-DD por <quem>. O /fluxo-ambiente e o /fluxo-plano só começam com "aprovado". -->
+**Status:** rascunho <!-- rascunho | aprovado em AAAA-MM-DD por <quem>. O /ambiente e o /plano só começam com "aprovado". -->
 
 | Versão | Data | O que mudou | Aprovado por |
 |---|---|---|---|
@@ -71,7 +71,7 @@ erDiagram
 
 - Requisitos: <ex.: PHP 8.3, Composer, Node 22, MySQL>
 - Como subir: <comandos — copiar também para "Comandos do projeto" no AGENTS.md>
-- Instalação e conferência, passo a passo: `docs/AMBIENTE.md` (gerado por `/fluxo-ambiente`)
+- Instalação e conferência, passo a passo: `docs/AMBIENTE.md` (gerado por `/ambiente`)
 
 ## 9. Pendências técnicas
 

@@ -1,13 +1,13 @@
 ---
-name: fluxo-release
-description: Prepara a publicação de uma versão — confere o marco, define a versão, atualiza o CHANGELOG.md e percorre o checklist e o rollback do docs/OPERACAO.md. Use quando pedirem /fluxo-release, "publicar versão" ou ao fechar um marco.
+name: release
+description: Prepara a publicação de uma versão — confere o marco, define a versão, atualiza o CHANGELOG.md e percorre o checklist e o rollback do docs/OPERACAO.md. Use quando pedirem /release, "publicar versão" ou ao fechar um marco.
 ---
 
 # Release
 
 O deploy em produção é sempre feito pelo humano.
 
-1. **Condições.** Se uma falhar, pare e liste o que falta: etapas do marco aprovadas; `/fluxo-revisao` sem item crítico;
+1. **Condições.** Se uma falhar, pare e liste o que falta: etapas do marco aprovadas; `/revisao` sem item crítico;
    CI verde no último PR; testado em homologação; rollback preenchido na seção 3 do `OPERACAO.md`.
 2. **Versão:** quebra compatibilidade → MAIOR; funcionalidade nova → MENOR; só correção → CORREÇÃO. Proponha e confirme.
 3. Mova "Não publicado" do `CHANGELOG.md` para `## [X.Y.Z] - AAAA-MM-DD`: Adicionado, Alterado, Corrigido, Segurança.

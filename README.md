@@ -23,7 +23,7 @@ node novo-projeto.mjs "Loja" --grande --pasta ~/projetos/loja
 Sem `--pasta`, o projeto nasce ao lado deste repositório. O script recusa pastas que já têm arquivos e não envia nada
 para a internet.
 
-Depois, abra a IA na pasta do projeto e digite `/fluxo-setup` (no Codex, `$fluxo-setup`).
+Depois, abra a IA na pasta do projeto e digite `/setup` (no Codex, `$setup`).
 
 **O passo a passo completo está no [GUIA.md](GUIA.md).**
 

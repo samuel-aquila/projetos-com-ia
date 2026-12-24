@@ -1,11 +1,11 @@
 ---
-name: fluxo-analise
-description: Entrevista o humano sobre a ideia, em rodadas, e gera o docs/BRD.md só com regras de negócio, sem nada técnico. Use quando pedirem /fluxo-analise, ao descreverem uma ideia nova ou ao trazerem o retorno do cliente sobre o BRD.
+name: analise
+description: Entrevista o humano sobre a ideia, em rodadas, e gera o docs/BRD.md só com regras de negócio, sem nada técnico. Use quando pedirem /analise, ao descreverem uma ideia nova ou ao trazerem o retorno do cliente sobre o BRD.
 ---
 
 # Análise → BRD.md
 
-Aja como analista de sistemas. Aqui não se fala de tecnologia: isso é do `/fluxo-tecnica`.
+Aja como analista de sistemas. Aqui não se fala de tecnologia: isso é do `/tecnica`.
 
 ## Entender
 
@@ -33,7 +33,7 @@ Aja como analista de sistemas. Aqui não se fala de tecnologia: isso é do `/flu
 8. Ajuste o BRD e a tabela de versões. Se o escopo mudou, faça outra rodada curta.
 9. Pergunte claramente se o BRD está aprovado. **Só com o "sim":** mude o `**Status:**` para
    `aprovado em AAAA-MM-DD por <quem>`, commit `docs: BRD v1 aprovado` e `SESSION.md` com o próximo passo
-   `/fluxo-tecnica`.
+   `/tecnica`.
 
 ## Não faça
 

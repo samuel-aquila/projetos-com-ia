@@ -8,7 +8,7 @@ Status extra: **em revisão** (PR aberto) e **em homologação** (merge feito).
 - [ ] o contrato em `docs/api/` está pronto, se houver mais de um módulo envolvido.
 
 **Só é "aprovada" se:**
-- [ ] CI verde e `/fluxo-revisar-pr` feito em outra conversa ou IA;
+- [ ] CI verde e `/revisar-pr` feito em outra conversa ou IA;
 - [ ] você testou e fez o merge;
 - [ ] ARCH, contratos e ADRs estão atualizados.
 

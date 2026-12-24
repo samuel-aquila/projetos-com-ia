@@ -1,6 +1,6 @@
 # Contratos entre módulos
 
-Escritos no `/fluxo-tecnica`, **antes** do código. Use o formato adequado ao projeto:
+Escritos no `/tecnica`, **antes** do código. Use o formato adequado ao projeto:
 
 - API HTTP: `openapi.yaml` (OpenAPI 3)
 - Eventos e filas: `asyncapi.yaml`

@@ -166,5 +166,5 @@ Git iniciado, com o ponto de restauração ${TAG}. Nada foi enviado para a inter
 Próximos passos:
   1. cd "${destino}"
   2. Abra a sua IA (ex.: claude)
-  3. Digite /fluxo-setup   (no Codex: $fluxo-setup)
+  3. Digite /setup   (no Codex: $setup)
 `);

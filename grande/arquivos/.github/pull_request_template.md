@@ -12,7 +12,7 @@
 - [ ] `bash scripts/verificar.sh` passou
 - [ ] ARCH, contratos e ADRs atualizados, se mudaram
 - [ ] Sem segredo nem dado pessoal real
-- [ ] `/fluxo-revisar-pr` feito em outra conversa ou IA
+- [ ] `/revisar-pr` feito em outra conversa ou IA
 
 ## Riscos e como desfazer
 - <...>

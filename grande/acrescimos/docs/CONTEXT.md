@@ -1,6 +1,6 @@
 ## Módulos
 
-> Um chat por módulo. Preenchido por `/fluxo-tecnica`.
+> Um chat por módulo. Preenchido por `/tecnica`.
 
 | Módulo | Pasta | O que faz | Pode depender de |
 |---|---|---|---|
