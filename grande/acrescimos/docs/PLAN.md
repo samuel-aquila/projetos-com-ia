@@ -1,15 +1,9 @@
-## Projeto grande: quando uma etapa começa e termina
+## Regras das etapas neste projeto
 
-Status extra: **em revisão** (PR aberto) e **em homologação** (merge feito).
+Há mais duas situações: **em PR** e **em homologação**.
 
-**Só começa se:**
-- [ ] tem critérios de aceite claros e um módulo definido;
-- [ ] o que está em "Depende de" foi aprovado;
-- [ ] o contrato em `docs/api/` está pronto, se houver mais de um módulo envolvido.
+**Para começar,** a etapa pertence a um módulo, as que ela espera já foram aprovadas e o contrato que usa existe.
 
-**Só é "aprovada" se:**
-- [ ] CI verde e `/revisar-pr` feito em outra conversa ou IA;
-- [ ] você testou e fez o merge;
-- [ ] ARCH, contratos e ADRs estão atualizados.
+**Para ser aprovada,** passou no CI, foi lida por outra IA ou outro chat com `/revisar-pr`, você testou e juntou à `main`.
 
-A etapa 01 também configura `scripts/verificar.sh`, para o CI rodar os testes do projeto.
+A etapa 01 também ensina o `scripts/verificar.sh` a testar este projeto.

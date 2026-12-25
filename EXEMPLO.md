@@ -56,7 +56,7 @@ claude
 
 ```text
 /analise
-Problema hoje: o João marca tudo no WhatsApp e às vezes agenda dois clientes no mesmo horário.
+O que incomoda: o João marca tudo no WhatsApp e às vezes agenda dois clientes no mesmo horário.
 Quem usa: os clientes, pelo celular, e o João.
 O que precisa: ver horários livres, marcar, cancelar; o João ver a agenda do dia.
 Exemplo real: sábado passado, dois clientes chegaram às 10h.
@@ -186,11 +186,11 @@ Repita até o último marco ser aprovado.
 /revisao
 ```
 
-> **IA:** 1 item crítico: trocando o número na URL, um cliente vê o horário de outro. 2 médios, 3 baixos. O que corrijo?
+> **IA:** 1 item grave: trocando o número na URL, um cliente vê o horário de outro. 2 médios, 3 baixos. O que corrijo?
 >
-> **Você:** O crítico e os médios.
+> **Você:** O grave e os médios.
 
-Item crítico aberto impede a publicação.
+Item grave aberto impede a publicação.
 
 ### 9. Publicar
 

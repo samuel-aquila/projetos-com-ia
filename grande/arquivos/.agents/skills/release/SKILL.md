@@ -1,21 +1,20 @@
 ---
 name: release
-description: Prepara a publicação de uma versão — confere o marco, define a versão, atualiza o CHANGELOG.md e percorre o checklist e o rollback do docs/OPERACAO.md. Use quando pedirem /release, "publicar versão" ou ao fechar um marco.
+description: Prepara uma versão para o humano publicar, com número, lista de mudanças e plano de volta. Use com /release, quando um marco estiver aprovado e revisado.
 ---
 
-# Release
+# Preparar uma versão
 
-O deploy em produção é sempre feito pelo humano.
+**Só começa se:** as etapas do marco estão aprovadas, a última `/revisao` não tem item grave aberto, a homologação foi testada e a
+parte "Voltar atrás" do `docs/OPERACAO.md` está escrita. Diga o que faltar e pare.
 
-1. **Condições.** Se uma falhar, pare e liste o que falta: etapas do marco aprovadas; `/revisao` sem item crítico;
-   CI verde no último PR; testado em homologação; rollback preenchido na seção 3 do `OPERACAO.md`.
-2. **Versão:** quebra compatibilidade → MAIOR; funcionalidade nova → MENOR; só correção → CORREÇÃO. Proponha e confirme.
-3. Mova "Não publicado" do `CHANGELOG.md` para `## [X.Y.Z] - AAAA-MM-DD`: Adicionado, Alterado, Corrigido, Segurança.
-4. Peça autorização e abra o PR `chore(release): vX.Y.Z`.
-5. Percorra o checklist da seção 2 do `OPERACAO.md` com o humano, item a item.
-6. Depois do merge, com autorização: `git tag vX.Y.Z` e `git push origin vX.Y.Z`.
-7. O humano publica. Peça que ele teste o essencial e observe o monitoramento. Atualize `PLAN.md` e `SESSION.md`.
+1. **Número.** Olhe o que mudou para quem usa: só conserto sobe o último número, novidade sobe o do meio, algo que deixa de
+   funcionar como antes sobe o primeiro. Proponha e explique.
+2. **Mudanças.** Escreva no `CHANGELOG.md` para o usuário, não para o programador.
+3. **PR** `chore: versão X.Y.Z`, com autorização.
+4. **Ensaio.** Leia com o humano a lista "Publicar" do `OPERACAO.md`. Ele confirma cada linha.
+5. **Tag.** Depois do merge e com o "sim", crie e envie `vX.Y.Z`.
+6. **No ar.** O humano publica, testa o essencial e observa por um tempo combinado. Algo estranho? Volte atrás primeiro e use
+   `/incidente`.
 
-## Não faça
-
-- Não publique, não pule o rollback e não prossiga com item crítico aberto.
+Feche atualizando o `PLAN.md` e o `SESSION.md`.

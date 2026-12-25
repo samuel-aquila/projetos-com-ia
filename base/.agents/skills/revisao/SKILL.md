@@ -1,37 +1,43 @@
 ---
 name: revisao
-description: Revisa UX e segurança do código funcional, gera relatório priorizado em docs/reviews/ e aplica só as correções aprovadas. Use quando pedirem /revisao, no fim de um marco ou antes de publicar.
+description: Examina o código que já funciona pelos olhos de quem usa e de quem ataca, entrega um relatório em docs/revisoes/ e corrige o que o humano escolher. Use com /revisao, ao fechar um marco e sempre antes de publicar.
 ---
 
 # UX e segurança
 
-## 1. Levantar
+O código funciona. Agora a pergunta é se dá gosto de usar e se aguenta alguém mal-intencionado. Rode o projeto e experimente;
+não julgue só lendo. Pule o que não existe neste tipo de projeto.
 
-Leia no BRD os perfis e dados pessoais, no TRD a segurança, e o código do marco. Rode os testes e a auditoria
-de dependências da stack, se existir. Ignore itens que não se aplicam ao tipo de projeto.
+## Como quem usa
 
-**UX**
-- As telas seguem o `PROTOTIPO.md`, inclusive nos estados de vazio, carregando e erro.
-- Os fluxos "M" funcionam do começo ao fim sem ajuda.
-- Erros dizem o que aconteceu e o que fazer. Há estados de carregando, vazio e erro.
-- Ação destrutiva pede confirmação ou pode ser desfeita.
-- Funciona no celular e com teclado; contraste, textos alternativos e rótulos corretos.
+Percorra cada funcionalidade essencial do começo ao fim, comparando com o `docs/PROTOTIPO.md`:
 
-**Segurança (base OWASP Top 10)**
-- Acesso conferido no servidor em toda rota, inclusive trocando IDs na URL.
-- Sem injeção (SQL, comandos), XSS ou CSRF.
-- Senhas com hash forte, limite de tentativas, sessão que expira.
-- Nenhum segredo no código nem no histórico do git.
-- Uploads validados; dependências sem falha conhecida; logs e erros sem dado sensível.
-- LGPD: coleta só o necessário e controla quem vê.
+- Dá para terminar sem ninguém explicar?
+- O que aparece quando não há nada, quando demora e quando falha? A mensagem ajuda a sair do problema?
+- Toquei sem querer em apagar. E agora?
+- No celular, com uma mão? Só com o teclado? Com letra grande e pouca luz?
 
-## 2. Relatar
+## Como quem ataca
 
-Crie `docs/reviews/AAAA-MM-DD-revisao.md`:
-`# | Tipo | Severidade (crítica/alta/média/baixa) | Onde | Problema | Correção | Situação`.
-Diga também o que não foi possível verificar. Mostre o resumo e pergunte o que corrigir. **Pare e espere.**
+- Troco o número no endereço ou no pedido: vejo o que é de outra pessoa?
+- Escrevo código, aspas ou um texto enorme onde se esperava um nome: o que acontece?
+- Tento mil senhas seguidas. Alguém me para? A sessão termina quando saio?
+- Procuro senhas e chaves nos arquivos **e nos commits antigos.**
+- Envio um arquivo que não é o que diz ser.
+- As bibliotecas têm falhas publicadas? Use a verificação da própria linguagem.
+- As mensagens de erro e os registros contam mais do que deviam? Há dado pessoal guardado sem motivo?
 
-## 3. Corrigir
+## Relatório
 
-Um item aprovado por vez, críticos primeiro: corrija, teste, commit `fix(seguranca): ...` ou `fix(ux): ...` e
-marque como resolvido. Item crítico aberto impede a publicação. No fim, atualize o `SESSION.md`.
+`docs/revisoes/AAAA-MM-DD.md`, do mais grave ao mais leve:
+
+| Nº | Gravidade | O que acontece | Onde | Como resolver | Situação |
+|---|---|---|---|---|---|
+
+Grave é o que expõe dados, perde dados ou impede o uso. Registre também o que você não teve como conferir. Mostre ao humano e
+**espere ele escolher.**
+
+## Ajustes
+
+Um de cada vez, a partir do mais grave: corrija, teste e salve com `fix(ux):` ou `fix(seguranca):`, marcando no relatório.
+Enquanto houver item grave aberto, recomende não publicar.

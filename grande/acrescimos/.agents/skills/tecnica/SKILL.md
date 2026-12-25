@@ -1,14 +1,10 @@
-## Projeto grande
+## Neste projeto, que é grande
 
-**Portão extra:** a parte 1 de `docs/UX-SEGURANCA.md` precisa estar "aprovado".
+**Antes, também:** a primeira parte de `docs/UX-SEGURANCA.md` aprovada.
 
-Antes de escolher a stack (passo 3):
-1. Preencha a **parte 2** de `docs/UX-SEGURANCA.md`: ameaças dos fluxos críticos e como evitar cada uma.
-2. Use as jornadas, as telas e as ameaças como critérios de comparação da stack.
-
-Além do TRD e do ARCH:
-- divida o sistema em módulos e registre-os no `CONTEXT.md` e no `ARCH.md`. Prefira poucos: uma pessoa só mantém tudo;
-- escreva os contratos em `docs/api/` antes de qualquer código;
-- preencha as seções 10 a 12 do TRD e "Ambientes" no `OPERACAO.md`;
-- ADR obrigatório para stack, divisão em módulos, banco e hospedagem;
-- sugira ao humano pedir uma segunda opinião sobre TRD e ARCH a outra IA antes de aprovar.
+1. Escreva a segunda parte dela, o que pode dar errado e como evitar, **antes** de falar de tecnologia. Uma opção que dificulta
+   uma proteção ou piora uma jornada perde pontos na comparação.
+2. Separe em módulos no `CONTEXT.md` e no `ARCH.md`. Cada módulo é mais um chat e mais um contrato para manter: use o mínimo.
+3. Escreva os contratos em `docs/api/`.
+4. Complete no TRD os contratos, as promessas e o caminho até a produção, e os ambientes no `docs/OPERACAO.md`.
+5. Sugira que outra IA leia TRD e ARCH e tente derrubá-los, antes de o humano aprovar.

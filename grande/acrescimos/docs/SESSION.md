@@ -1,16 +1,13 @@
-## Frentes por módulo
+## Por módulo
 
-> Um bloco por módulo, um chat por bloco. Cada conversa edita **só o seu**; o "Estado atual" lá em cima muda
-> quando um PR entra na `main` ou a fase muda.
+Cada chat cuida do seu bloco. A parte "Agora", no alto, só muda quando um PR entra na `main` ou o projeto muda de fase.
 
-<!-- Copie este modelo:
-
-### <modulo>
-
-- **Etapa / branch / PR:** NN · `etapa/NN-...` · #<n>
-- **Status:** em andamento | PR em revisão | em homologação
-- **Feito:** <...>
-- **Próximo passo exato:** <...>
-- **Bloqueios:** <...>
-- **Atualizado em / ferramenta:** <AAAA-MM-DD> · <...>
+<!-- Modelo:
+### <módulo>
+- **Etapa, branch e PR:** <...>
+- **Situação:** <...>
+- **Já feito:** <...>
+- **Fazer em seguida:** <...>
+- **Travado por:** <...>
+- **Escrito em:** <data, ferramenta>
 -->

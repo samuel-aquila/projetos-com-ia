@@ -1,43 +1,34 @@
-# PLAN — marcos e etapas
+# Plano
 
-> Gerado por `/plano` a partir de BRD, TRD e ARCH. Executado por `/etapa`.
-> Status da etapa: pendente · em andamento · em teste · aprovada · bloqueada
+**Status:** rascunho <!-- quando o humano aprovar: aprovado em AAAA-MM-DD. O /etapa espera por isso. -->
 
-**Status do plano:** rascunho <!-- rascunho | aprovado em AAAA-MM-DD -->
+> Escrito pelo `/plano`. Um **marco** é algo que já dá para usar; uma **etapa** é um pedaço dele que dá para testar.
+> Situações: a fazer, fazendo, em teste, aprovada, travada.
 
 ## Marcos
 
-| Marco | O que passa a funcionar | Etapas | Status |
+| Versão | No fim, dá para | Etapas | Situação |
 |---|---|---|---|
-| v0.1.0 | <ex.: esqueleto e primeira funcionalidade> | 01–03 | pendente |
+| v0.1.0 | <...> | 01 a 03 | a fazer |
 
 ## Etapas
 
-| # | Etapa | Marco | Requisitos | Módulo | Depende de | Status | Commit / PR |
+| Nº | Etapa | Versão | Atende | Módulo | Espera por | Situação | Commit ou PR |
 |---|---|---|---|---|---|---|---|
-| 01 | Esqueleto rodando | v0.1.0 | — | — | — | pendente | |
+| 01 | Primeiro sinal de vida | v0.1.0 | — | — | — | a fazer | |
 
----
+### 01. Primeiro sinal de vida
 
-## Etapa 01 — Esqueleto rodando
+O projeto abre, mostra algo e tem um teste automático passando. Ainda sem funcionalidade.
 
-**Objetivo:** o projeto roda localmente e um teste automatizado passa.
+- **Construir:** as pastas do `ARCH.md`, o início mínimo, um teste e os comandos no `AGENTS.md`
+- **Pronto quando:** executar e testar funcionam seguindo só o que está escrito
+- **Como testar:** <escrito no fim da etapa>
 
-**Entregas:**
-- Estrutura de pastas do `ARCH.md`
-- Comandos do projeto preenchidos no `AGENTS.md`
-- 1 teste de exemplo
+<!-- Uma seção como esta para cada etapa. -->
 
-**Critérios de aceite:**
-- [ ] O projeto roda sem erro
-- [ ] O comando de testes passa
+## Ideias
 
-**Como testar:** <preenchido ao concluir a etapa>
+Boas, mas não agora. Entram no plano só com a sua decisão.
 
----
-
-<!-- Copie o bloco acima para cada etapa. -->
-
-## Ideias futuras (fora do escopo atual)
-
-- <não implementar sem replanejar>
+- <...>

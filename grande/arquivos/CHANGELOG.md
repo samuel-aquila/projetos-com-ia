@@ -1,6 +1,7 @@
-# Changelog
+# O que mudou
 
-Atualizado por `/release`. Formato [Keep a Changelog](https://keepachangelog.com/pt-BR/), versões
-[SemVer](https://semver.org/lang/pt-BR/).
+Do mais novo para o mais antigo, em palavras de quem usa. Preenchido pelo `/release`.
 
-## [Não publicado]
+## Próxima versão
+
+- <...>

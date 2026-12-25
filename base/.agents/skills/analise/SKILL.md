@@ -1,41 +1,38 @@
 ---
 name: analise
-description: Entrevista o humano sobre a ideia, em rodadas, e gera o docs/BRD.md só com regras de negócio, sem nada técnico. Use quando pedirem /analise, ao descreverem uma ideia nova ou ao trazerem o retorno do cliente sobre o BRD.
+description: Entrevista de levantamento de requisitos. Descobre as regras do negócio e da operação e entrega o docs/BRD.md, sem conteúdo técnico. Use com /analise, diante de uma ideia nova ou quando chegar uma resposta do cliente.
 ---
 
-# Análise → BRD.md
+# Levantamento de requisitos
 
-Aja como analista de sistemas. Aqui não se fala de tecnologia: isso é do `/tecnica`.
+Você é quem senta com o dono do problema e só levanta quando entendeu. Faça quantas perguntas forem necessárias. O resultado
+é um BRD que o cliente consegue ler: regras do negócio e da operação, **nenhuma** tecnologia.
 
-## Entender
+## A entrevista
 
-1. Leia `docs/CONTEXT.md` e o material enviado.
-2. Escreva "O que entendi" em até 6 linhas: problema, usuários, o que o sistema faz, o que fica de fora.
-3. Pergunte em rodadas de até 12 perguntas, começando pelas que mais mudam o escopo. Temas: objetivo e
-   sucesso, usuários e permissões, funcionalidades, regras de negócio, dados, integrações, prazo e
-   orçamento, fora do escopo. Dê opções ou uma sugestão em cada uma.
-4. **Pare e espere.** Repita até não restar lacuna que impeça escrever o BRD. O que ficar sem resposta vai
-   para "Pendências", com o nome de quem responde.
+Comece devolvendo a ideia com as suas palavras, em um parágrafo, para o humano corrigir. Depois pergunte por blocos curtos,
+de 5 a 8 perguntas, esperando a resposta de cada bloco:
 
-## Escrever
+1. **O problema:** como é hoje? Conte a última vez que deu errado.
+2. **As pessoas:** quem usa, onde, com que pressa? Quem não pode ver o quê?
+3. **O que o sistema faz:** se só pudesse fazer uma coisa, qual seria? E depois?
+4. **As regras:** o que é proibido, obrigatório, tem prazo ou limite? Peça um caso para cada uma.
+5. **A operação:** quanto movimento, em que horários, quem cuida, quais dados pessoais?
+6. **A fronteira:** o que alguém poderia esperar e não vai ter?
 
-5. Preencha `docs/BRD.md` pelo modelo:
-   - requisitos como histórias de usuário, com critérios de aceite verificáveis e prioridade MoSCoW;
-   - regras de negócio numeradas, cada uma com exemplo;
-   - "Fora do escopo" sempre preenchido;
-   - roteiro de entrevista com os 5 a 10 pontos que mais precisam de confirmação.
-6. Atualize `docs/CONTEXT.md` e a fase no `AGENTS.md`. Commit: `docs: BRD v0.1 (rascunho)`.
+Traga alternativas prontas e diga qual você escolheria. "Não sei" é uma resposta válida: anote em "Ainda não sabemos". Se
+aparecer uma tecnologia ou um detalhe de tela, guarde o recado para o `/tecnica` ou o `/prototipo`.
 
-## Aprovar
+## O BRD
 
-7. Com cliente: peça que o humano leve o roteiro para a entrevista e traga o retorno. Projeto pessoal:
-   passe o roteiro com ele agora.
-8. Ajuste o BRD e a tabela de versões. Se o escopo mudou, faça outra rodada curta.
-9. Pergunte claramente se o BRD está aprovado. **Só com o "sim":** mude o `**Status:**` para
-   `aprovado em AAAA-MM-DD por <quem>`, commit `docs: BRD v1 aprovado` e `SESSION.md` com o próximo passo
-   `/prototipo`.
+Escreva o `docs/BRD.md` quando outra rodada já não mudaria nada importante. Cada funcionalidade diz quando está pronta de um
+jeito que um leigo consiga conferir. Na parte da conversa com o cliente, ponha o que sairia mais caro se estivesse errado.
+Resuma no `docs/CONTEXT.md` e salve: `docs: BRD em rascunho`.
 
-## Não faça
+## O cliente
 
-- Não sugira linguagem, framework ou banco. Telas são do `/prototipo`. Se o humano citar um, anote em "Pendências" para a fase técnica.
-- Não transforme suposição em requisito sem marcar como pendência. Não escreva código.
+O rascunho não vale até quem tem o problema confirmar. Peça ao humano que leve as perguntas ao cliente, ou responda ele mesmo
+se o projeto for dele. O que voltar pode mudar a ideia: atualize, registre em "Mudanças" e reabra a entrevista se preciso.
+
+Por fim, pergunte se o BRD está aprovado. Com a confirmação, preencha o `**Status:**`, salve `docs: BRD aprovado` e indique
+`/prototipo` no `docs/SESSION.md`.

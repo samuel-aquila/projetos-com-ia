@@ -1,30 +1,24 @@
-# Segredos e configurações locais
-.env
-.env.*
+# Nunca enviar: senhas e chaves
+.env*
 !.env.example
-*.pem
 *.key
+*.pem
+*.p12
 
-# Dependências
+# Baixado ou gerado de novo quando preciso (a etapa 01 ajusta à linguagem do projeto)
 node_modules/
 vendor/
-
-# Build e cache
-dist/
+.venv/
+__pycache__/
 build/
-.cache/
+dist/
+target/
 coverage/
 *.log
 
-# Sistema e editor
+# Só desta máquina
+.claude/settings.local.json
+.idea/
+.vscode/
 .DS_Store
 Thumbs.db
-desktop.ini
-.vscode/*
-!.vscode/extensions.json
-.idea/
-
-# Arquivos pessoais de agentes (não compartilhar)
-CLAUDE.local.md
-AGENTS.override.md
-.claude/settings.local.json

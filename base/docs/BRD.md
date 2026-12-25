@@ -1,77 +1,64 @@
-# BRD — Business Requirements Document (requisitos de negócio)
+# BRD: o que o negócio precisa
 
-> Responde **o quê** e **por quê**, na linguagem do cliente. Nada de tecnologia aqui.
-> Gerado por `/analise`; aprovado por você e, se houver, pelo cliente.
+**Status:** rascunho <!-- quando o humano aprovar: aprovado em AAAA-MM-DD por <quem>. O /prototipo espera por isso. -->
 
-**Status:** rascunho <!-- rascunho | aprovado em AAAA-MM-DD por <quem>. O /prototipo só começa com "aprovado". -->
+> Escrito pelo `/analise` a partir da entrevista. Só regras do negócio e da operação: se uma frase cita linguagem, banco ou
+> framework, ela pertence ao TRD.
 
-| Versão | Data | O que mudou | Aprovado por |
+## O problema
+
+<O que acontece hoje, com um caso real, e o que isso custa a quem sofre.>
+
+## As pessoas
+
+| Quem | Chega querendo | Pode | Não pode |
 |---|---|---|---|
-| 0.1 | <data> | Rascunho a partir das especificações da ideia | — |
+| <...> | <...> | <...> | <...> |
 
-## 1. Contexto e problema
+## Funcionalidades
 
-<Situação atual do cliente, o que dá errado hoje, quanto isso custa (tempo, dinheiro, retrabalho).>
+Prioridade: **essencial** (sem ela não resolve), **importante** ou **depois**.
 
-## 2. Objetivos
+### F01. <Nome> (essencial)
 
-- O1: <objetivo mensurável — ex.: reduzir de 2 dias para 2 horas o tempo de fechamento de pedido>
-- O2: <...>
+<Quem faz o quê e o que recebe em troca, em uma ou duas frases.>
 
-## 3. Usuários e perfis
+Pronto quando:
+- [ ] <situação que qualquer pessoa consegue conferir>
+- [ ] <o que acontece quando dá errado>
 
-| Perfil | Quem é | O que precisa fazer | Frequência de uso |
-|---|---|---|---|
-| <Administrador> | <...> | <...> | <diária> |
+## Regras do negócio
 
-## 4. Requisitos funcionais
-
-> Formato: história de usuário + critérios de aceite verificáveis. Prioridade MoSCoW:
-> **M** = obrigatório, **S** = importante, **C** = desejável, **W** = não agora.
-
-### RF01 — <nome curto> · Prioridade: M
-**Como** <perfil>, **quero** <ação>, **para** <benefício>.
-
-Critérios de aceite:
-- [ ] Dado <situação>, quando <ação>, então <resultado esperado>.
-- [ ] <...>
-
-### RF02 — <nome curto> · Prioridade: S
-...
-
-## 5. Regras de negócio
-
-| Código | Regra | Exemplo |
+| Regra | O que diz | Um caso |
 |---|---|---|
-| RN01 | <ex.: pedido acima de R$ 500 exige aprovação do gerente> | <...> |
+| R01 | <...> | <com nomes e números> |
 
-## 6. Requisitos não funcionais (visão do negócio)
+## Operação
 
-- Acesso: <celular, computador, ambos?>
-- Volume esperado: <nº de usuários / registros>
-- Disponibilidade: <horário comercial? 24h?>
-- Dados pessoais (LGPD): <quais dados pessoais, quem pode ver>
-- Acessibilidade / idioma: <...>
+- **Movimento esperado:** <pessoas, registros, horários de pico>
+- **Quando precisa estar no ar:** <...>
+- **Onde é usado:** <celular na rua, computador no balcão>
+- **Informações pessoais:** <quais, para quê, quem vê, até quando>
+- **Quem cuida no dia a dia:** <...>
 
-## 7. Fora do escopo
+## Fora desta versão
 
-- <o que explicitamente NÃO será feito nesta versão>
+- <...>
 
-## 8. Premissas e riscos
+## Ainda não sabemos
 
-- Premissa: <o que estamos assumindo como verdade>
-- Risco: <o que pode dar errado> → mitigação: <...>
+| Pergunta | Quem responde |
+|---|---|
+| <...> | <...> |
 
-## 9. Pendências
+## Para a conversa com o cliente
 
-- [ ] <pergunta ainda sem resposta — quem responde>
+> O mais incerto ou caro de errar vem primeiro. Em projeto pessoal, você faz os dois papéis.
 
-## 10. Roteiro para a entrevista com o cliente
+1. <pergunta sem palavra técnica>
 
-> Em projeto pessoal, responda você mesmo a estas perguntas.
+## Mudanças
 
-> Pontos para confirmar pessoalmente antes de aprovar este BRD.
-
-1. <confirmar regra RN01 com exemplo real>
-2. <mostrar a lista de funcionalidades M e perguntar: "se só existissem essas, o sistema já serviria?">
-3. <...>
+| Data | O que mudou | Por quê |
+|---|---|---|
+| {{DATA}} | Modelo criado | — |

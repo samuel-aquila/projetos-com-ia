@@ -1,27 +1,28 @@
 ---
 name: setup
-description: Preenche a identidade do projeto e confere a estrutura criada pelo kit (AGENTS.md, docs/, skills, git). Use no começo de um projeto novo, quando faltar um arquivo do fluxo ou quando pedirem /setup.
+description: Primeira conversa de um projeto novo. Registra o que ele é, para quem e quem aprova, e deixa pronto para a análise. Use com /setup ou quando o AGENTS.md ainda tiver campos vazios.
 ---
 
-# Setup do projeto
+# Identidade do projeto
 
-1. **Confira a estrutura:** `AGENTS.md`, `CLAUDE.md`, `.gitignore`, `.env.example`, `docs/` (CONTEXT, SESSION,
-   BRD, TRD, ARCH, PLAN, `decisions/`), `.agents/skills/` e `scripts/sync-agentes.mjs`.
-   `PROTOTIPO.md` e `.githooks/commit-msg` também. Avise o que faltar. Nunca sobrescreva um arquivo existente.
-2. **Pergunte só o que ainda não tem resposta:**
-   1. O que é o projeto, em uma linha: para quem e qual problema resolve.
-   2. É pessoal ou para um cliente? Quem aprova?
-   3. A stack já está decidida? Se não, fica para `/tecnica`.
-   4. Identificadores do código em inglês ou português?
-3. Preencha "Projeto" e "Convenções" no `AGENTS.md` e "O projeto em 5 linhas" no `CONTEXT.md`.
-   O que não souber continua como `<preencher>`.
-4. Rode `git config core.hooksPath .githooks` (necessário de novo em cada clone) e `node scripts/sync-agentes.mjs`, e confira que `git tag` mostra `ponto-seguro-setup`.
-5. Atualize o `SESSION.md` (próximo passo: `/analise`) e faça commit `docs: identidade do projeto`.
-6. Entregue ao humano esta conferência:
-   - [ ] Nome e resumo certos no `AGENTS.md`
-   - [ ] Os comandos `/setup`, `/analise` etc. aparecem na ferramenta (no Codex, `$setup`)
-   - [ ] Numa conversa nova, "onde paramos?" devolve a fase e o próximo passo
+O kit já montou as pastas. Falta dizer que projeto é este.
 
-## Não faça
+**Converse.** Pergunte de uma vez, pulando o que já foi dito:
+- Que problema este projeto resolve, e de quem?
+- É seu ou de um cliente? Quem dá a palavra final?
+- Já existe alguma tecnologia obrigatória? (Se não, isso se decide no `/tecnica`.)
+- Os nomes no código serão em inglês ou português?
 
-- Não escreva código da aplicação. Não invente stack nem requisito.
+**Registre.** Complete o começo e o fim do `AGENTS.md` e a parte "O projeto" do `docs/CONTEXT.md`. Resposta que não veio
+continua em branco: nada de inventar.
+
+**Confira a máquina do fluxo.**
+1. `git config core.hooksPath .githooks`, que se perde quando o projeto é clonado.
+2. `node scripts/sincronizar-skills.mjs`.
+3. Se algum arquivo citado na tabela do `AGENTS.md` sumiu (fora o `AMBIENTE.md`, que nasce depois), avise.
+
+**Entregue.** Aponte o próximo passo no `docs/SESSION.md`, salve com `docs: identidade do projeto` e peça ao humano para:
+- ler o começo do `AGENTS.md` e ver se é isso mesmo;
+- abrir um chat novo, perguntar "onde paramos?" e ver se a resposta indica o `/analise`.
+
+Nesta skill não se escolhe tecnologia nem se escreve código.

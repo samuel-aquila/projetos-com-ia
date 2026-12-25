@@ -1,78 +1,63 @@
-# TRD — Technical Requirements Document (requisitos técnicos)
+# TRD: como vai ser construído
 
-> Responde **como** o BRD será construído. Gerado por `/tecnica` depois do BRD e do protótipo aprovados.
-> Toda escolha relevante aqui tem um ADR correspondente em `docs/decisions/`.
+**Status:** rascunho <!-- quando o humano aprovar: aprovado em AAAA-MM-DD por <quem>. O /ambiente e o /plano esperam por isso. -->
 
-**Status:** rascunho <!-- rascunho | aprovado em AAAA-MM-DD por <quem>. O /ambiente e o /plano só começam com "aprovado". -->
+> Escrito pelo `/tecnica`, com base no BRD e no protótipo já aprovados. Detalhe o bastante para outra pessoa conseguir montar.
+> Apague as seções que não servem a este tipo de projeto.
 
-| Versão | Data | O que mudou | Aprovado por |
+## Tecnologias
+
+| Papel | Escolhida | Versão | Motivo |
 |---|---|---|---|
-| 0.1 | <data> | Rascunho | — |
+| Linguagem | <...> | <...> | <ligado ao BRD ou ao que você já domina> |
+| Framework ou bibliotecas | <ou "nenhum"> | <...> | <...> |
+| Onde guarda os dados | <...> | <...> | <...> |
+| Onde roda | <...> | <...> | <...> |
 
-## 1. Stack
+## Dados
 
-| Camada | Escolha | Por quê (resumo) | ADR |
-|---|---|---|---|
-| Linguagem / framework back-end | <ex.: PHP 8.3 + Laravel> | <...> | 0001 |
-| Front-end | <ex.: Blade + Alpine / React> | <...> | |
-| Banco de dados | <ex.: MySQL 8> | <...> | |
-| Hospedagem / deploy | <ex.: Hostinger compartilhada, deploy via git> | <...> | |
-| Autenticação | <ex.: sessão + senha com hash bcrypt> | <...> | |
-
-## 2. Modelo de dados
-
-| Entidade | Campos principais | Relacionamentos |
+| O que é guardado | Informações | Ligado a |
 |---|---|---|
-| <Cliente> | id, nome, email (único), telefone, criado_em | 1:N Pedido |
+| <...> | <campo: tipo, obrigatório?> | <...> |
 
-<Diagrama opcional (Mermaid):>
+O que acontece ao apagar ou alterar algo que outros registros usam: <...>
 
-```mermaid
-erDiagram
-  CLIENTE ||--o{ PEDIDO : faz
-```
+## Das funcionalidades ao sistema
 
-## 3. Telas / endpoints
+Toda funcionalidade essencial precisa de uma linha.
 
-| Requisito (BRD) | Tela ou endpoint | Método | Quem acessa |
+| BRD | Tela | O que o sistema expõe | Quem alcança |
 |---|---|---|---|
-| RF01 | `/clientes` | GET, POST | Administrador |
+| F01 | T01 | <rota, comando, função ou mensagem> | <...> |
 
-## 4. Integrações externas
+## Serviços externos
 
-| Serviço | Para quê | Autenticação | O que acontece se cair |
-|---|---|---|---|
-| <ex.: API de pagamento> | <...> | <chave em .env> | <...> |
+| Serviço | Uso | Se ele parar |
+|---|---|---|
+| <...> | <...> | <o que o usuário vê> |
 
-## 5. Requisitos não funcionais (técnicos)
+## Infraestrutura
 
-- Desempenho: <ex.: páginas principais abrem em menos de 2 s>
-- Compatibilidade: <navegadores / versões / celular>
-- Backup: <frequência, onde>
-- Logs: <o que registrar — nunca senhas ou dados sensíveis>
+- **Publicação:** <como uma versão chega ao usuário>
+- **Custo por mês:** <...>
+- **Cópias de segurança:** <de quanto em quanto tempo, onde, como restaurar>
+- **Registros (logs):** <o que anotar, sem dados pessoais>
 
-## 6. Segurança (mínimo obrigatório)
+## Proteções
 
-- [ ] Validação de toda entrada no servidor
-- [ ] Consultas parametrizadas (sem SQL concatenado)
-- [ ] Saída escapada (contra XSS) e proteção CSRF em formulários
-- [ ] Senhas com hash forte (bcrypt/argon2); nunca em texto puro
-- [ ] Controle de acesso checado no servidor em cada rota
-- [ ] Segredos só em `.env`; `.env.example` sem valores reais
-- [ ] Dependências auditadas (`npm audit` / `composer audit`)
+| Risco neste projeto | O que fazemos |
+|---|---|
+| Alguém ver ou mudar o que não é seu | <a conferência fica no servidor, em cada acesso> |
+| Entrada maliciosa ou inválida | <...> |
+| Senha ou chave exposta | <...> |
+| Biblioteca com falha conhecida | <...> |
 
-## 7. Estratégia de testes
+## Como saber que funciona
 
-- Unitários: <ferramenta — ex.: PHPUnit / Vitest> para regras de negócio (RN*)
-- Integração / ponta a ponta: <ex.: testes de rota / Playwright> para os fluxos M
-- Teste manual: o roteiro "Como testar" de cada etapa no `PLAN.md`
+- **Testes automáticos:** <ferramenta>, cobrindo primeiro as regras R01, R02...
+- **Teste do conjunto:** <os caminhos essenciais, de ponta a ponta>
+- **Teste feito por você:** o roteiro de cada marco no `PLAN.md`
 
-## 8. Ambiente de desenvolvimento
+## Em aberto
 
-- Requisitos: <ex.: PHP 8.3, Composer, Node 22, MySQL>
-- Como subir: <comandos — copiar também para "Comandos do projeto" no AGENTS.md>
-- Instalação e conferência, passo a passo: `docs/AMBIENTE.md` (gerado por `/ambiente`)
-
-## 9. Pendências técnicas
-
-- [ ] <...>
+- <...>

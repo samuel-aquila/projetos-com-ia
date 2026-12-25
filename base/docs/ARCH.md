@@ -1,50 +1,33 @@
-# ARCH — arquitetura
+# Arquitetura
 
-> Como o código está organizado e por quê. Atualizado quando a estrutura muda.
-> Preenchido primeiro por `/tecnica`; depois, sempre que uma etapa criar pasta, camada ou padrão novo.
+> As regras duráveis da estrutura. O que muda toda semana fica no `SESSION.md`. Criado pelo `/tecnica`.
 
-## Visão geral
+## Retrato
 
-<Um parágrafo: tipo de aplicação (site, API + SPA, monolito MVC...), como as partes conversam.>
+<Que tipo de sistema é e quais peças conversam entre si.>
 
 ```mermaid
-flowchart LR
-  U[Usuário] --> F[Front-end]
-  F --> B[Back-end]
-  B --> D[(Banco)]
+flowchart TB
+  pessoa([Pessoa]) --> interface[Interface]
+  interface --> regras[Regras do negócio]
+  regras --> dados[(Dados)]
 ```
 
-## Estrutura de pastas
+## Peças
 
-```
-<preencher depois do TRD — ex.:>
-src/
-  controllers/   recebe a requisição e devolve a resposta
-  services/      regras de negócio (RN*)
-  models/        acesso ao banco
-  views/         telas
-tests/
-docs/
-```
+| Peça | Pasta | Cuida de | Usa | Nunca usa |
+|---|---|---|---|---|
+| Interface | <...> | mostrar e receber | regras | dados |
+| Regras do negócio | <...> | aplicar R01, R02... | dados | interface |
+| Dados | <...> | guardar e buscar | — | interface, regras |
 
-## Camadas e responsabilidades
+## Combinados do código
 
-| Camada | Pode chamar | Não pode chamar |
-|---|---|---|
-| controllers | services | models direto |
-| services | models | views |
+- **Nomes:** <...>
+- **Quando algo falha:** <onde é tratado, o que o usuário lê, o que fica registrado>
+- **Validação:** <...>
+- **Configurações:** <lidas do `.env`, em um lugar só>
 
-## Padrões adotados
+## Um caminho por dentro
 
-- Nomes: <ex.: classes em PascalCase, arquivos em kebab-case>
-- Tratamento de erro: <ex.: exceções de domínio + página de erro amigável>
-- Validação: <onde e como>
-- Configuração: variáveis em `.env`, lidas num único lugar
-
-## Fluxos importantes
-
-<Para os 1–3 fluxos mais críticos, descreva o caminho (ou um diagrama de sequência).>
-
-## Decisões que moldaram a arquitetura
-
-- `decisions/0001-...md` — <título>
+<Escolha a ação mais importante e conte por quais peças ela passa, da interface até os dados e de volta.>

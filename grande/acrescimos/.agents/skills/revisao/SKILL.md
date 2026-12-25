@@ -1,6 +1,6 @@
-## Projeto grande
+## Neste projeto, que é grande
 
-- Faça em **todo marco**. Compare o código com `docs/UX-SEGURANCA.md`: cada jornada funciona? Cada proteção
-  existe e foi testada? Atualize a coluna "Situação".
-- Cada correção aprovada vira uma branch `fix/...` com PR, pelo `/etapa`.
-- Item crítico aberto bloqueia o `/release`.
+Todo marco passa por aqui. Além das perguntas acima, siga o `docs/UX-SEGURANCA.md` linha a linha: cada jornada termina bem? Cada
+proteção resiste quando você tenta passar por ela? Atualize a situação lá.
+
+As correções entram por PR, em branches `fix/<assunto>`. Item grave aberto segura o `/release`.

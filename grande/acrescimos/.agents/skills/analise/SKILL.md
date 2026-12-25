@@ -1,14 +1,12 @@
-## Projeto grande: UX e segurança primeiro
+## Neste projeto, que é grande: comece por UX e segurança
 
-Faça isto **antes** do passo 5 (escrever o BRD):
+O primeiro bloco da entrevista é sobre isso, antes de listar funcionalidades:
 
-1. Dedique a primeira rodada de perguntas a UX e segurança: quem usa e em que situação, jornadas principais, o que
-   não pode dar errado, dados pessoais ou dinheiro envolvidos, quem pode ver e fazer o quê.
-2. Preencha a **parte 1** de `docs/UX-SEGURANCA.md`, sem tecnologia.
-3. Peça a aprovação dela. Só com o "sim", mude o status da parte 1 e siga para o BRD.
+- Conte um dia de quem vai usar. Onde a pessoa está, com pressa, com qual aparelho?
+- O que nunca pode acontecer com ela?
+- Que informação faria estrago se vazasse? Quem precisa mesmo vê-la?
 
-No BRD:
-- use IDs com área: `RF-<AREA>-NN` e `RN-<AREA>-NN`;
-- requisitos não funcionais têm meta mensurável;
-- várias pessoas opinando: anote quem pediu cada requisito e liste as contradições para o humano decidir;
-- passou de umas 400 linhas: divida em `docs/BRD-<tema>.md` e deixe o `BRD.md` como índice.
+Preencha a primeira parte de `docs/UX-SEGURANCA.md`, peça aprovação e só então continue para o BRD.
+
+No BRD, ponha a área no código (`F-VENDAS-01`, `R-VENDAS-01`). Quando duas pessoas pedirem coisas opostas, registre as duas e
+deixe o humano decidir. Se o arquivo ficar grande demais para ler de uma vez, separe um por área e use o `BRD.md` como índice.

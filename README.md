@@ -1,6 +1,7 @@
 # projetos-com-ia
 
-Kit para criar projetos com IA sem perder o controle: a IA pergunta, documenta e codifica; você decide e aprova.
+Para criar projetos com IA começando pelo que importa: entender o problema e especificar antes de codificar. Os agentes fazem o
+trabalho de digitar; as decisões são suas.
 O contexto fica em arquivos, então qualquer conversa ou IA continua de onde a outra parou.
 
 Funciona com Claude Code, Codex, Cursor e Antigravity, e com qualquer linguagem.
@@ -52,22 +53,14 @@ Na dúvida, comece pequeno.
 | `novo-projeto.mjs` | Monta o projeto |
 | `imagens/` | Diagramas do fluxo |
 
-### Mudar o kit
-
-- Vale para todos os projetos: edite em `base/`.
-- Só para o pequeno: em `base/`, entre linhas `<!-- pequeno -->` e `<!-- /pequeno -->`.
-- Só para o grande: em `grande/`.
-- `{{NOME}}`, `{{PORTE}}` e `{{DATA}}` são preenchidos na criação.
-
-As mudanças valem para os próximos projetos; os já criados não se alteram.
-
 ## Licença e créditos
 
-[MIT](LICENSE) © 2026 Samuel Aquila, com partes © 2026 Isac Ghilardi.
+[MIT](LICENSE) © 2026 Samuel Aquila. Cada projeto criado leva uma cópia em `.agents/LICENCA-DO-KIT.txt`; ela cobre os arquivos do
+kit, não o código que você escrever.
 
-- Fluxo Setup → Análise → Codificação e a etapa de preparar o ambiente: palestra de **Gustavo Guanabara** na Campus
-  Party, em 22/11/2026. Os diagramas foram redesenhados a partir
-  dos slides dele. Este repositório não é oficial nem ligado a ele.
-- Adaptado de [fluxo-de-projeto-com-ia](https://github.com/isacGhilardi/fluxo-de-projeto-com-ia), de **Isac Ghilardi**
-  (commit `a4530d9`), também MIT. Cada projeto criado leva uma cópia dela em
-  `.agents/LICENCA-DO-KIT.txt`; ela cobre os arquivos do kit, não o código que você escrever.
+Inspirado na palestra de **Gustavo Guanabara** na Campus Party, em 22/11/2026: as fases, a divisão entre humano, saída e agentes, os
+documentos e as três primeiras skills. Os diagramas foram redesenhados a partir dos slides. Este projeto não é oficial nem ligado
+a ele.
+
+Agradecimento a **Isac Ghilardi**, cujo [fluxo-de-projeto-com-ia](https://github.com/isacGhilardi/fluxo-de-projeto-com-ia) foi
+referência de estudo.

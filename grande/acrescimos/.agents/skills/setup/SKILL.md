@@ -1,9 +1,7 @@
-## Projeto grande
+## Neste projeto, que é grande
 
-- Confira também `docs/UX-SEGURANCA.md`, `docs/OPERACAO.md`, `docs/api/`, `CHANGELOG.md`, `.github/` e
-  `scripts/verificar.sh`.
-- Sugira criar um repositório **privado** no GitHub: `gh repo create <nome> --private --source . --push`. Só execute
-  com autorização. Depois, o humano pode proteger a `main` nas configurações, exigindo PR e CI verde; não exija
-  aprovação de outra pessoa, porque o autor não aprova o próprio PR. Se o plano do GitHub não permitir proteger
-  repositório privado, vale a regra do `AGENTS.md`.
-- Nenhuma credencial de produção fica no computador em que a IA roda.
+Ofereça criar o repositório privado no GitHub, porque as etapas vão entrar por PR:
+`gh repo create <nome> --private --source . --push`. Execute só com o "sim".
+
+Explique ao humano que ele pode exigir PR e CI na `main`, nas configurações do repositório, se o plano dele no GitHub permitir.
+Quem trabalha só não deve exigir aprovação: ninguém aprova o próprio PR.

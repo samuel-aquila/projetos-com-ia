@@ -1,24 +1,20 @@
-## Projeto grande: regras adicionais
+## A mais neste projeto, que é grande
 
-Valem junto com tudo acima.
+**UX e segurança abrem o projeto**, e só depois vem o resto. Elas ficam em `docs/UX-SEGURANCA.md`.
 
-| Arquivo ou comando | Para que serve |
+**Cada módulo tem o seu chat.** Neste chat, mexa em um módulo só e escreva apenas no bloco dele no `docs/SESSION.md`. Se a
+tarefa invadir outro módulo, avise em vez de entrar.
+
+**Cada etapa tem a sua branch e termina em um PR.** Ao abrir o PR, pare. Quem junta à `main` e quem publica é o humano; você não
+usa senhas de produção. Os documentos feitos antes do plano podem ir direto para a `main`.
+
+**Módulos conversam por contrato.** Está em `docs/api/`; quem muda a conversa muda o contrato no mesmo PR.
+
+| Também existe | Para |
 |---|---|
-| `docs/UX-SEGURANCA.md` | UX e segurança, definidas **antes** do resto |
-| `docs/OPERACAO.md` | Ambientes, publicação, rollback, incidentes |
-| `docs/api/` | Contratos entre módulos |
-| `CHANGELOG.md` | O que mudou em cada versão |
-| `.github/`, `scripts/verificar.sh` | Modelo de PR e CI |
-| `<modulo>/AGENTS.md` | Regras próprias de um módulo, se precisar |
-| `/revisar-pr` | Outra conversa ou IA revisa o PR |
-| `/release` | Prepara versão, changelog e rollback |
-| `/incidente` | Problema em produção e postmortem |
-
-- **Autonomia:** pare no fim de **toda etapa**. Uma etapa = uma branch = um PR.
-- **O merge é sempre do humano.** Você nunca faz merge, deploy em produção nem usa credencial de produção.
-- **UX e segurança primeiro.** Nenhuma escolha técnica antes de `docs/UX-SEGURANCA.md` ter a parte 1 aprovada.
-- **Um chat por módulo.** Trabalhe só no módulo desta conversa e no bloco dele no `SESSION.md`. Precisa mexer em
-  outro módulo? Pare e avise.
-- **Contrato primeiro.** Mudou a comunicação entre módulos? Atualize `docs/api/` no mesmo PR.
-- **Branches:** documentos da análise vão direto na `main`. Depois do plano aprovado, tudo entra por PR, em
-  `etapa/NN-descricao` ou `fix/descricao`.
+| `/revisar-pr` | Um segundo olhar, de outro chat ou outra IA |
+| `/release` | Preparar uma versão |
+| `/incidente` | Agir quando a produção falha |
+| `docs/OPERACAO.md` | Publicar, voltar atrás e acompanhar |
+| `CHANGELOG.md` | Contar aos usuários o que mudou |
+| `scripts/verificar.sh` | A conferência que o CI repete em cada PR |

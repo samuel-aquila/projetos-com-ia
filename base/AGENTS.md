@@ -1,104 +1,110 @@
-# AGENTS.md — instruções para agentes de IA
+# {{NOME}}
 
-> Fonte única de regras para qualquer IA (Claude Code, Codex, Cursor, Antigravity).
-> `CLAUDE.md` só importa este arquivo. Edite as regras aqui, não em cópias.
+Este arquivo orienta qualquer IA que trabalhe aqui: Claude Code, Codex, Cursor, Antigravity ou outra. É o único lugar
+das regras; o `CLAUDE.md` apenas aponta para cá.
 
-## Projeto
+- **Resumo:** <para quem é e que problema resolve>
+- **Tamanho:** {{PORTE}}
+- **Tecnologias:** <definidas no `/tecnica`>
+- **Fase:** setup <!-- setup, análise, protótipo, técnica, ambiente, plano, codificação, revisão, operação -->
 
-- **Nome:** {{NOME}}
-- **Em uma linha:** <o que é, para quem e qual problema resolve>
-- **Porte:** {{PORTE}}
-- **Stack:** <preencher depois do TRD>
-- **Fase atual:** Setup <!-- Setup | Análise | Protótipo | Análise técnica | Ambiente | Planejamento | Codificação | Revisão | Operação -->
+## Quem faz o quê
 
-## Ao iniciar QUALQUER conversa (obrigatório)
+- **Humano:** resolve o problema. Decide, responde, testa e aprova.
+- **Agente (você):** entrevista, especifica, planeja e escreve o código que foi especificado.
+- **Saída:** todo resultado vira arquivo. O que ficou só no chat está perdido.
 
-1. Leia `docs/SESSION.md` (onde paramos) e `docs/CONTEXT.md` (visão geral).
-2. Dos outros documentos, leia só o que a tarefa pedir.
-3. Rode `git status` e `git log --oneline -5` para conferir o estado real.
-4. Antes de agir, responda em 3 linhas: **fase atual**, **última etapa concluída**, **próximo passo**.
+A ordem é ideia → especificação → plano → tarefas → código. Se não dá para especificar com precisão, ainda não dá para
+desenvolver: volte e pergunte.
 
-## Mapa dos arquivos
+## Conversa nova
 
-| Arquivo | Para que serve | Quem atualiza |
+Você não viu os chats anteriores, mas eles deixaram tudo escrito. Antes da primeira resposta:
+
+1. abra `docs/SESSION.md` e `docs/CONTEXT.md`;
+2. veja no git se há algo não salvo e quais foram os últimos commits;
+3. conte ao humano, em poucas linhas, a fase, o que já ficou pronto e o que vem agora.
+
+Os outros documentos só são abertos quando a tarefa precisar deles.
+
+## Onde está cada coisa
+
+| Arquivo | Responde | Comando que mantém |
 |---|---|---|
-| `docs/CONTEXT.md` | Visão geral, escopo, glossário | `/analise` |
-| `docs/SESSION.md` | Onde paramos e próximo passo | `/sessao` |
-| `docs/BRD.md` | Requisitos de negócio: o quê e por quê | `/analise` |
-| `docs/PROTOTIPO.md`, `docs/prototipo/` | Telas aprovadas: imagens, comportamento, visual | `/prototipo` |
-| `docs/TRD.md` | Requisitos técnicos: como | `/tecnica` |
-| `docs/ARCH.md` | Arquitetura, pastas, camadas | `/tecnica`, `/etapa` |
-| `docs/AMBIENTE.md` | Como instalar e conferir o ambiente | `/ambiente` (cria o arquivo) |
-| `docs/PLAN.md` | Marcos, etapas e status | `/plano`, `/etapa` |
-| `docs/decisions/` | Registro de decisões (ADR) | Toda decisão relevante |
-| `docs/reviews/` | Relatórios de UX e segurança | `/revisao` |
-| `.agents/skills/` | Skills do projeto (fonte) | `/criar-skill` |
-| `.claude/skills/`, `.agents/workflows/` | Cópias geradas | **Nunca à mão**: `node scripts/sync-agentes.mjs` |
+| `docs/CONTEXT.md` | Que projeto é este? | `/analise` |
+| `docs/SESSION.md` | Onde paramos? | `/sessao` |
+| `docs/BRD.md` | O que o negócio precisa? | `/analise` |
+| `docs/PROTOTIPO.md` | Como são as telas? | `/prototipo` |
+| `docs/TRD.md` | Com que tecnologia e estrutura? | `/tecnica` |
+| `docs/ARCH.md` | Como o código se organiza? | `/tecnica`, `/etapa` |
+| `docs/AMBIENTE.md` | Como rodar em outro computador? | `/ambiente`, que o cria |
+| `docs/PLAN.md` | O que falta construir? | `/plano`, `/etapa` |
+| `docs/decisoes/` | Por que escolhemos isso? | quem tomar a decisão |
+| `docs/revisoes/` | O que a revisão encontrou? | `/revisao` |
 
-## Comandos do fluxo
+As skills ficam em `.agents/skills/`. As versões em `.claude/skills/` e `.agents/workflows/` são geradas por
+`node scripts/sincronizar-skills.mjs`: não as edite.
 
-Ordem: setup → análise → protótipo → técnica → ambiente → plano → etapas → revisão.
+## Comandos, na ordem
 
-| Comando | O que faz |
-|---|---|
-| `/setup` | Preenche a identidade do projeto e confere a estrutura |
-| `/analise` | Perguntas sobre a ideia → `BRD.md` |
-| `/prototipo` | Telas no Figma, antes do código → `PROTOTIPO.md`. Exige BRD aprovado |
-| `/tecnica` | Perguntas técnicas → `TRD.md`, `ARCH.md`, ADRs. Exige BRD e protótipo aprovados |
-| `/ambiente` | Confere e prepara o computador, com teste de status. Exige BRD e TRD aprovados |
-| `/plano` | Divide o trabalho em marcos e etapas → `PLAN.md` |
-| `/etapa` | Implementa, testa e versiona as etapas |
-| `/revisao` | Revisão de UX e segurança |
-| `/sessao` | Fecha a sessão e salva o contexto |
-| `/criar-skill` | Cria, instala ou ajusta skills |
+| Comando | Serve para | Depende de |
+|---|---|---|
+| `/setup` | Identificar o projeto | — |
+| `/analise` | Levantar os requisitos do negócio | — |
+| `/prototipo` | Desenhar as telas no Figma | BRD aprovado |
+| `/tecnica` | Definir tecnologia e estrutura | BRD e protótipo aprovados |
+| `/ambiente` | Deixar o computador pronto e testado | BRD e TRD aprovados |
+| `/plano` | Dividir em marcos e etapas | TRD aprovado |
+| `/etapa` | Codificar | plano aprovado |
+| `/revisao` | Examinar UX e segurança | código funcionando |
+| `/sessao` | Salvar o contexto antes de sair | — |
+| `/criar-skill` | Transformar um pedido repetido em comando | — |
 
-No Codex, use `$nome` no lugar de `/nome`.
+O Codex usa `$` no lugar da barra.
 
-## Regras de trabalho
+## Combinados
 
-- **Pergunte antes de supor.** Use as perguntas interativas da ferramenta, se ela tiver; senão, numere-as.
-  Ofereça opções e uma sugestão. Não invente requisito.
-- **Só um humano aprova.** Nunca mude o status de BRD, protótipo, TRD ou marco para "aprovado" sem ele dizer isso.
-- **Nada fora do escopo.** Ideia nova vai para "Ideias futuras" no `PLAN.md`.
-- **Os documentos mandam.** Se o código precisar divergir de BRD, TRD ou ARCH, pare e avise.
-- **Decisão relevante vira ADR** em `docs/decisions/`.
-- **Segredos nunca no código.** Use `.env` (fora do git) e mantenha o `.env.example` sem valores reais.
-- **Relate com honestidade.** Teste que falhou ou passo pulado é dito, com a saída do erro.
+- **Perguntar é parte do trabalho.** Use o modo interativo da ferramenta; sem ele, numere as perguntas. Sempre sugira uma
+  resposta. O que não foi dito é pergunta, não requisito.
+- **Aprovação vem do humano, por escrito no chat.** Só então a linha `**Status:**` de um documento muda.
+- **Especificação vence código.** Encontrou um conflito com um documento aprovado? Mostre e espere.
+- **Ideia fora da hora** vai para a lista de ideias do `PLAN.md`.
+- **Escolha importante** ganha um arquivo em `docs/decisoes/`.
+- **Senha e chave** ficam no `.env`, nunca no código, no git ou no chat.
+- **Diga a verdade sobre o resultado,** inclusive o teste que falhou e o que você não conferiu.
 
-## Autonomia
+## Até onde ir sozinho
 
-**Sempre pare e peça autorização antes de:**
+Peça permissão, a cada vez, para:
 
-- publicar: `git push`, deploy, enviar mensagem ou dado para fora;
-- apagar dados, arquivos que você não criou, branches ou tags; rodar `git reset --hard` ou `push --force`;
-- gastar dinheiro ou contratar serviço;
-- mudar o escopo ou contrariar um documento aprovado;
-- instalar algo no computador.
+- mandar qualquer coisa para fora do computador (envio ao GitHub, deploy, mensagens);
+- apagar o que não foi você que criou ou reescrever o histórico do git;
+- instalar programas;
+- gastar dinheiro;
+- mexer no que já foi aprovado.
 
 <!-- pequeno -->
-**Projeto pequeno:** depois do plano aprovado, siga de etapa em etapa sozinho, com testes e um commit em
-cada uma. Pare no fim de cada marco para o humano testar e aprovar. Pare antes disso se um teste não
-passar e você não conseguir resolver, ou se faltar uma decisão do humano.
+**Neste projeto, pequeno:** com o plano aprovado, avance pelas etapas sem pedir licença, testando e salvando cada uma. A
+parada é no fim do marco, para o humano testar. Pare antes se um teste resistir ou se faltar uma decisão.
 <!-- /pequeno -->
 
 ## Versionamento
 
-- **Autoria só do humano.** Use a identidade do git já configurada. Nunca acrescente `Co-Authored-By`, "Generated with"
-  ou qualquer menção à IA em commits, PRs ou tags. O hook em `.githooks/` remove o que escapar dos commits.
-- Commits pequenos com prefixo: `feat`, `fix`, `docs`, `refactor`, `test`, `chore`.
-  Ex.: `feat(etapa-03): cadastro de clientes`.
-- Antes de mudança arriscada: `git tag ponto-seguro-<descricao>`.
-- Para desfazer, prefira `git revert <hash>`.
+- **Autoria só do humano.** Use a identidade do git já configurada. Nada de `Co-Authored-By`, "Generated with" ou outra
+  menção à IA em commits, PRs ou tags. O hook em `.githooks/` limpa o que escapar.
+- Um commit por passo aprovado, com o tipo na frente: `docs:`, `feat:`, `fix:`, `test:`, `refactor:` ou `chore:`.
+- Ponto de restauração antes de algo arriscado: `git tag restauracao-<motivo>`.
+- Voltar atrás: `git revert`, que preserva o histórico.
 
-## Comandos do projeto
+## Rodar o projeto
 
-<!-- Preenchidos por /ambiente e pela etapa 01. -->
-- Instalar dependências: `<preencher>`
-- Rodar em desenvolvimento: `<preencher>`
-- Testes: `<preencher>`
-- Lint/format: `<preencher>`
+<!-- O /ambiente e a etapa 01 preenchem. -->
 
-## Convenções de código
+| Para | Comando |
+|---|---|
+| Instalar | <...> |
+| Executar | <...> |
+| Testar | <...> |
+| Verificar estilo | <...> |
 
-- Idioma dos identificadores: <inglês | português>. Textos da interface: português (Brasil).
-- Pastas, camadas e padrões: `docs/ARCH.md`.
+Nomes no código em <inglês ou português>; textos para o usuário em português do Brasil.

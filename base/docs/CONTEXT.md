@@ -1,44 +1,38 @@
-# CONTEXT — visão geral de {{NOME}}
+# Contexto
 
-> Primeiro arquivo que qualquer pessoa (ou IA) deve ler depois do `SESSION.md`.
-> Curto de propósito: é um mapa, não um depósito. Detalhes ficam nos outros docs.
+> Uma página, para entender o projeto sem ter visto os chats anteriores.
 
-## O projeto em 5 linhas
+## O projeto
 
-- **Problema:** <qual dor existe hoje>
-- **Solução:** <o que o sistema faz>
-- **Usuários:** <quem usa — perfis>
-- **Cliente / dono:** <quem aprova — em projeto pessoal, você>
-- **Sucesso é:** <como saber que deu certo — 1 ou 2 métricas>
+<Dois ou três parágrafos curtos: a situação de hoje, o que vamos construir e o que melhora quando estiver pronto.>
 
-## Escopo
+- **É para:** <pessoas ou empresa>
+- **Quem aprova:** <nome; em projeto pessoal, você>
+- **Vai ter dado certo quando:** <um sinal que dá para observar>
 
-**Dentro (versão 1):**
-- <funcionalidade principal 1>
-- <funcionalidade principal 2>
+## Fronteira
 
-**Fora (não fazer agora):**
-- <o que ficou para depois>
-
-## Glossário (linguagem do negócio)
-
-| Termo | Significado neste projeto |
+| Entra agora | Não entra |
 |---|---|
-| <ex.: Pedido> | <definição usada pelo cliente> |
+| <...> | <...> |
 
-## Mapa dos documentos
+## Vocabulário
 
-| Doc | Estado | Última atualização |
+Palavras que têm um sentido próprio aqui. Use-as iguais nos documentos, nas telas e no código.
+
+- **<Termo>:** <sentido>
+
+## Situação dos documentos
+
+| Documento | Situação | Desde |
 |---|---|---|
-| `BRD.md` | rascunho / aprovado | <data> |
-| `PROTOTIPO.md` | rascunho / aprovado / não se aplica | <data> |
-| `TRD.md` | rascunho / aprovado | <data> |
-| `ARCH.md` | rascunho / aprovado | <data> |
-| `PLAN.md` | <n> de <total> etapas concluídas | <data> |
-| `decisions/` | <n> decisões registradas | <data> |
+| BRD | não iniciado | {{DATA}} |
+| Protótipo | não iniciado | {{DATA}} |
+| TRD e arquitetura | não iniciado | {{DATA}} |
+| Plano | não iniciado | {{DATA}} |
 
-## Restrições importantes
+## Condições
 
-- Prazo: <data ou "sem prazo fixo">
-- Orçamento / hospedagem: <ex.: hospedagem compartilhada com PHP, sem servidor dedicado>
-- Outras: <LGPD, acessibilidade, dispositivos, internet fraca...>
+- **Prazo:** <...>
+- **Dinheiro:** <...>
+- **Outras:** <lei, aparelhos, internet, acessibilidade>

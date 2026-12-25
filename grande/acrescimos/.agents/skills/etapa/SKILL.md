@@ -1,22 +1,17 @@
-## Projeto grande: uma etapa, uma branch, um PR
+## Neste projeto, que é grande: da branch ao PR
 
-**Antes de codificar**
-- Confira as condições de início no `PLAN.md` e leia `docs/UX-SEGURANCA.md` e o contrato do módulo.
-- Crie a branch a partir da `main` atualizada: `git switch -c etapa/NN-descricao`. Se houver outra etapa em
-  andamento no mesmo computador: `git worktree add ../<projeto>-etapa-NN -b etapa/NN-descricao`.
-- Crie ou atualize o bloco do seu módulo no `SESSION.md`.
+**Ao começar,** leia também o contrato e a parte de `docs/UX-SEGURANCA.md` que toca a etapa. Atualize a `main` e saia dela:
+`git switch -c etapa/NN-assunto`. Se outro chat já trabalha nesta pasta, use uma pasta própria:
+`git worktree add ../<projeto>-NN -b etapa/NN-assunto`. Anote a etapa no bloco do módulo.
 
-**Entregar**
-1. Rode `bash scripts/verificar.sh`. Só siga se passar.
-2. Commit na branch: `feat(etapa-NN): <resumo>`.
-3. Peça autorização para o `git push` e para abrir o PR com o modelo de `.github/`.
-4. Acompanhe o CI. Vermelho: corrija na mesma branch.
-5. Marque "em revisão", sugira `/revisar-pr NN` em **outra** conversa ou IA e entregue o roteiro
-   "Como testar". **Pare aqui, em toda etapa.** O merge é do humano.
+**Ao terminar:**
+1. `bash scripts/verificar.sh` sem erros.
+2. Commit `feat(etapa-NN): <o que passou a funcionar>`.
+3. Com o "sim" do humano, envie a branch e abra o PR pelo modelo.
+4. Espere o CI. Se reprovar, resolva na mesma branch.
+5. **Pare.** Entregue o link e o roteiro de teste, e sugira `/revisar-pr NN` em outro chat ou IA.
 
-**Depois da resposta**
-- **Ajustes:** corrija só o apontado, na mesma branch, e entregue de novo.
-- **Merge feito e etapa testada:** atualize a `main` local. Na próxima branch, marque "aprovada", registre o número
-  do PR e atualize o `SESSION.md`.
-- **Fim do marco:** sugira `/revisao` e depois `/release`.
-- **Deu muito errado:** proponha `git revert` por PR.
+**Quando o humano voltar:**
+- com ajustes: faça na mesma branch e pare de novo;
+- com o merge feito e testado: atualize a `main` e registre a aprovação junto com a próxima etapa;
+- no fim do marco: indique `/revisao` e, depois, `/release`.

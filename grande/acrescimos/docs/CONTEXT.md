@@ -1,17 +1,7 @@
 ## Módulos
 
-> Um chat por módulo. Preenchido por `/tecnica`.
+Preenchido no `/tecnica`. Cada linha é um chat.
 
-| Módulo | Pasta | O que faz | Pode depender de |
+| Módulo | Pasta | Responsabilidade | Conversa com |
 |---|---|---|---|
-| <nome> | `<pasta>/` | <...> | <...> |
-
-## Ambientes
-
-Detalhes em `OPERACAO.md`.
-
-| Ambiente | Endereço | Para quê |
-|---|---|---|
-| Local | <...> | desenvolvimento |
-| Homologação | <...> | testar antes de publicar |
-| Produção | <...> | usuários reais |
+| <...> | <...> | <...> | <...> |

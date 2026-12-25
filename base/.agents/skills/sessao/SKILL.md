@@ -1,22 +1,22 @@
 ---
 name: sessao
-description: Fecha a sessão de trabalho — atualiza docs/SESSION.md com o feito e o próximo passo exato e faz commit, para outra conversa ou outra IA continuar. Use quando pedirem /sessao, "salvar o progresso", antes de trocar de IA ou quando a conversa estiver longa.
+description: Passa o bastão para o próximo chat. Escreve em docs/SESSION.md o que foi feito, o que ficou no meio e o próximo passo, e salva tudo no git. Use com /sessao, ao encerrar, ao trocar de ferramenta ou quando a conversa ficar longa.
 ---
 
-# Fechar a sessão
+# Passar o bastão
 
-Objetivo: quem abrir o projeto amanhã entende em 1 minuto onde parou.
+O próximo agente não verá este chat. O que ele precisa saber tem que estar nos arquivos.
 
-1. Rode `git status` e `git diff --stat` para ver o que mudou de verdade.
-2. Atualize o `docs/SESSION.md`: fase, etapa, próximo passo **exato** (um comando ou ação concreta), bloqueios e
-   último `ponto-seguro-*`.
+1. Compare o que o git mostra com o que você lembra de ter feito. Vale o git.
+2. Reescreva a parte "Agora" do `docs/SESSION.md`. O próximo passo é algo que se possa executar sem perguntar: um comando, ou
+   "terminar a validação do formulário de cadastro", nunca "continuar".
 <!-- pequeno -->
-   Acrescente uma entrada em "Sessões recentes" com data, ferramenta, feito, decisões e próximo passo.
-   Com mais de 5 entradas, resuma as antigas em uma linha cada no histórico.
+   No "Diário", conte a sessão em poucas linhas: feito, decidido, descoberto. Passou de cinco? A mais antiga vira uma linha em
+   "Antes disso".
 <!-- /pequeno -->
-3. Confira o status das etapas no `PLAN.md`, o mapa do `CONTEXT.md` e a fase no `AGENTS.md`.
-4. Decisão sem ADR: crie agora.
-5. Etapa pela metade: diga o que falta e o que já passa nos testes.
-6. Commit `docs: sessão AAAA-MM-DD`. Inclua código em andamento só se não quebrar o projeto; senão, avise.
-   Não faça `git push` sem autorização.
-7. Responda em 3 linhas: feito, próximo passo e como retomar ("numa conversa nova: onde paramos?").
+3. Ficou algo pela metade? Diga o que funciona, o que não funciona e onde você estava.
+4. Veja se o resto conta a mesma história: situações no `PLAN.md`, documentos no `CONTEXT.md`, fase no `AGENTS.md`. Decisão tomada
+   só no chat ganha arquivo em `docs/decisoes/`.
+5. Salve com `docs: sessão de AAAA-MM-DD`. Código que quebra o projeto não entra: avise que ficou sem salvar.
+
+Despeça-se com o próximo passo e a frase para retomar: "onde paramos?".

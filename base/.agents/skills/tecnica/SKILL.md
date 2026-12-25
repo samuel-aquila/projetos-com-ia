@@ -1,28 +1,37 @@
 ---
 name: tecnica
-description: A partir do BRD e do protótipo aprovados, faz perguntas técnicas, compara opções de stack e gera docs/TRD.md, docs/ARCH.md e os ADRs. Use quando pedirem /tecnica ou depois que o protótipo for aprovado.
+description: Entrevista técnica. Transforma o BRD e o protótipo aprovados em linguagem, estrutura de dados e infraestrutura, no docs/TRD.md e no docs/ARCH.md. Use com /tecnica ou logo depois de aprovar as telas.
 ---
 
-# Análise técnica → TRD.md
+# Levantamento técnico
 
-**Portão:** leia o `**Status:**` do `docs/BRD.md` e o do `docs/PROTOTIPO.md`. O BRD precisa começar com "aprovado"; o
-protótipo, com "aprovado" ou "não se aplica". Senão, pare, diga o que falta e sugira `/analise` ou `/prototipo`.
+**Antes:** o `**Status:**` do `docs/BRD.md` deve começar com "aprovado", e o do `docs/PROTOTIPO.md` com "aprovado" ou "não se
+aplica". Faltou um? Não siga; indique `/analise` ou `/prototipo`.
 
-1. Leia `BRD.md`, `PROTOTIPO.md`, `CONTEXT.md` e as preferências técnicas do humano.
-2. **Pergunte** em rodadas de até 10, com sugestão: onde vai rodar e quanto pode custar, banco de dados,
-   autenticação, integrações, volume, dispositivos, backup, o que o humano já domina. Pare e espere.
-3. **Stack:** se não estiver definida, compare 2 ou 3 opções (aprendizado, custo, adequação ao BRD) e
-   recomende uma. O humano decide. O kit é neutro: não assuma nenhuma linguagem.
-   Confira versões atuais na documentação oficial, não de memória.
-4. Preencha o `TRD.md` pelo modelo. Todo requisito "M" do BRD aparece em alguma tela, comando ou endpoint.
-   Toda tela do protótipo aparece na seção de telas do TRD.
-   Apague as seções que não se aplicam (ex.: telas num firmware) e diga por quê.
-5. Preencha o `ARCH.md`: visão geral, pastas, camadas e o que cada uma pode chamar.
-6. Crie um ADR para cada escolha relevante; no mínimo, a stack.
-7. Preencha "Stack" e a fase no `AGENTS.md`. Commit: `docs: TRD v0.1 (rascunho)`.
-8. Mostre um resumo e pergunte se o TRD está aprovado. **Só com o "sim":** mude o `**Status:**`, commit
-   `docs: TRD v1 aprovado` e `SESSION.md` com o próximo passo `/ambiente`.
+Você agora é a pessoa técnica da mesa. O que construir já está decidido; aqui se decide com o quê.
 
-## Não faça
+## Perguntar
 
-- Não escolha tecnologia sem justificar pelo BRD. Não codifique nem instale nada.
+Leia os dois documentos e pergunte o que eles não respondem, em blocos curtos e com uma sugestão em cada pergunta:
+
+- **Preferência:** alguma tecnologia que você quer, já conhece ou não aceita?
+- **Lugar:** onde vai rodar e quanto dá para gastar por mês?
+- **Dados:** quanto cresce, quanto tempo guarda, o que não pode se perder?
+- **Entrada:** precisa de conta e senha? Quantos tipos de acesso?
+- **Vizinhos:** que serviços ou aparelhos externos participam?
+
+Se a tecnologia estiver em aberto, mostre dois ou três caminhos com o preço de cada um e diga qual você seguiria. O mais
+simples que atende ao BRD costuma ganhar. Veja as versões atuais no site oficial. Quem bate o martelo é o humano.
+
+## Escrever
+
+- **`docs/TRD.md`**, o mais detalhado possível. Confira a ligação: cada funcionalidade essencial e cada tela têm uma linha.
+  Tire o que não faz sentido neste tipo de projeto.
+- **`docs/ARCH.md`**, com as peças e o que cada uma não pode usar.
+- **`docs/decisoes/`**, um arquivo por escolha difícil de desfazer. A tecnologia principal sempre ganha um.
+- **`AGENTS.md`**, com a linha das tecnologias.
+
+Salve `docs: TRD em rascunho` e apresente o resumo com o que mais pesa: custo, riscos e o que ficou em aberto. Aprovado?
+Preencha o `**Status:**`, salve `docs: TRD aprovado` e indique `/ambiente` no `docs/SESSION.md`.
+
+Nada é instalado nem codificado aqui.

@@ -10,11 +10,11 @@
 
 ![Visão geral do fluxo: setup, análise, protótipo, técnica, ambiente, plano, etapas, revisão e publicação](imagens/0-visao-geral.svg)
 
-- **BRD:** o quê e por quê, na língua do cliente.
+- **BRD:** as regras do negócio, em palavras que o cliente entende.
 - **PROTOTIPO:** as telas aprovadas, desenhadas no Figma.
-- **TRD:** como, na língua técnica.
+- **TRD:** a tecnologia, os dados e a estrutura.
 - **PLAN:** marcos (entregas utilizáveis) divididos em etapas pequenas.
-- **ADR:** registro curto de uma decisão e do motivo.
+- **Decisões:** um arquivo curto para cada escolha importante, com o motivo.
 
 ## Passo a passo
 
@@ -42,7 +42,7 @@ Descreva a ideia do seu jeito, junto com o comando:
 
 ```text
 /analise
-Problema hoje: ...
+O que me incomoda: ...
 Quem vai usar e para quê: ...
 O que precisa fazer, do mais ao menos importante: ...
 Um exemplo real: ...
@@ -50,7 +50,7 @@ O que NÃO precisa agora: ...
 Prazo, orçamento, referências: ...
 ```
 
-A IA pergunta em rodadas e escreve o BRD. **Com cliente:** leve o roteiro do fim do BRD para a conversa e traga o
+A IA entrevista você, bloco por bloco, e escreve o BRD. **Com cliente:** leve o roteiro do fim do BRD para a conversa e traga o
 retorno. **Projeto pessoal:** você responde. No fim, diga claramente que aprova.
 
 ### 3. Protótipo: `/prototipo`
@@ -144,7 +144,7 @@ O CI chama `scripts/verificar.sh`, que falha de propósito até a etapa 01 confi
 **Publicar:** `/revisao` ► `/release` ► você faz o deploy.
 **Deu problema:** `/incidente`. Primeiro estabilizar, depois consertar.
 
-### Se um dia houver equipe
+### Com mais pessoas
 
 - Exigir 1 aprovação de outra pessoa para o merge na `main`.
 - Criar `.github/CODEOWNERS` com o responsável por cada módulo.
@@ -160,23 +160,12 @@ git revert <hash>              # desfaz um commit com segurança
 git switch --detach <tag>      # só olhar como era; volte com: git switch main
 ```
 
-## Para depois
-
-Fora do kit por enquanto. Os pontos de encaixe:
-
-- **Obsidian:** os documentos já são Markdown, então dá para abrir a pasta `docs/` de um projeto no vault. Para guardar
-  aprendizados entre projetos, o lugar é um passo a mais no `/sessao`
-  (`base/.agents/skills/sessao/SKILL.md`), que grave uma nota no vault.
-- **GitHub Issues:** uma issue por etapa, com o número na coluna "Commit / PR" do `PLAN.md`; `/etapa` leria a issue
-  e o PR a fecharia.
-- **Projetos que já existem:** o script só cria projetos novos. A adoção é feita à parte, projeto por projeto.
-
 ## Problemas comuns
 
 | Problema | Solução |
 |---|---|
-| Os comandos não aparecem | `node scripts/sync-agentes.mjs` e abra uma conversa nova |
-| Não aparecem no Cursor | `node scripts/sync-agentes.mjs --cursor` |
-| Editei uma skill e nada mudou | Edite em `.agents/skills/`, não em `.claude/skills/`, e rode o sync |
+| Os comandos não aparecem | `node scripts/sincronizar-skills.mjs` e abra uma conversa nova |
+| Não aparecem no Cursor | `node scripts/sincronizar-skills.mjs --cursor` |
+| Editei uma skill e nada mudou | Edite em `.agents/skills/`, não em `.claude/skills/`, e rode `node scripts/sincronizar-skills.mjs` |
 | A IA esqueceu as regras | Conversa longa demais: `/sessao` e abra outra |
 | A IA diz que falta aprovação | Confira a linha `**Status:**` no BRD ou no TRD |

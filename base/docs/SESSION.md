@@ -1,27 +1,25 @@
-# SESSION — diário de bordo
+# Sessão
 
-> Atualizado por `/sessao`. Permite abrir uma conversa nova, ou trocar de IA, sem perder o fio.
+> Lido no começo de toda conversa e escrito no fim dela, pelo `/sessao`.
 
-## Estado atual
+## Agora
 
-- **Fase:** Setup
-- **Marco / etapa do PLAN:** —
-- **Próximo passo exato:** rodar `/setup`
-- **Bloqueios:** nenhum
-- **Último ponto seguro (tag):** `ponto-seguro-setup`
+- **Fase:** setup
+- **Marco e etapa:** —
+- **Fazer em seguida:** `/setup`
+- **Travado por:** nada
+- **Ponto de restauração:** `restauracao-setup`
 
 <!-- pequeno -->
-## Sessões recentes
+## Diário
 
-> A mais nova no topo. Guarde as 5 últimas; as antigas viram uma linha no histórico.
+As cinco últimas sessões, a mais nova primeiro.
 
-### {{DATA}} — criação do projeto
-
-- **Feito:** estrutura criada pelo kit.
-- **Decisões:** nenhuma.
-- **Próximo passo:** `/setup`.
+**{{DATA}}, criação.** Pasta montada pelo kit, ainda sem conteúdo do projeto.
 <!-- /pequeno -->
 
-## Histórico resumido
+## Antes disso
 
-- {{DATA}}: projeto criado pelo kit.
+Uma linha por sessão que saiu do diário.
+
+- {{DATA}}: projeto criado

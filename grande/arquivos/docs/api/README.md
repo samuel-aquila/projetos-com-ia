@@ -1,9 +1,7 @@
-# Contratos entre módulos
+# Contratos
 
-Escritos no `/tecnica`, **antes** do código. Use o formato adequado ao projeto:
+O combinado entre dois módulos, escrito antes de qualquer um dos dois ser codificado. Um arquivo por conversa, no formato que servir:
+OpenAPI para rotas web, AsyncAPI para eventos, ou uma página comum para serial, MQTT e bibliotecas.
 
-- API HTTP: `openapi.yaml` (OpenAPI 3)
-- Eventos e filas: `asyncapi.yaml`
-- Outros (serial, MQTT, biblioteca): um `.md` com mensagens, campos, tipos e erros
-
-Quem muda a comunicação atualiza o contrato no mesmo PR. Mudança incompatível exige ADR e nova versão.
+Todo contrato diz o que se envia, o que se recebe, o que pode dar errado e um exemplo de cada. Se uma mudança quebrar quem já usa,
+crie uma nova versão ao lado da antiga e explique em `docs/decisoes/`.

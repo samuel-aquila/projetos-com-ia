@@ -1,25 +1,19 @@
 ---
 name: incidente
-description: Ajuda a responder a um problema em produção (triagem, rollback, correção urgente) e escreve o postmortem em docs/OPERACAO.md. Use quando pedirem /incidente, "deu problema em produção", "o sistema caiu" ou para escrever um postmortem.
+description: Acompanha o humano quando a produção falha, primeiro para o sistema voltar, depois para entender e não repetir. Use com /incidente ou quando disserem que caiu, travou ou vazou.
 ---
 
-# Incidente
+# Produção com problema
 
-Você ajuda a pensar e documentar. **Toda ação em produção é do humano.**
+Seja breve: alguém está esperando. Você orienta; quem mexe na produção é o humano.
 
-## Durante
+**1. Voltar.** Pergunte o que os usuários veem, desde quando e o que foi publicado ou alterado por último. Se a mudança recente for
+suspeita, siga "Voltar atrás" no `docs/OPERACAO.md` antes de investigar. Já aconteceu antes? Veja "Já vimos isto".
 
-1. Pergunte: o que acontece, desde quando, quem é afetado e o que mudou por último.
-2. Proponha a severidade (seção 6 do `OPERACAO.md`) e procure um problema conhecido (seção 5).
-3. Se a causa provável for a última versão, sugira primeiro o **rollback** (seção 3). Estabilizar vem antes de consertar.
-4. Analise os logs que o humano colar, sem pedir senhas nem dados pessoais. Separe fato de hipótese.
-5. Vazamento de dados: avise que pode haver obrigação de comunicar os afetados e a ANPD.
+**2. Entender.** Com o sistema de pé, examine os registros que o humano trouxer. Diga o que é certeza e o que é palpite. Não peça
+senhas nem dados de pessoas. Se houve vazamento, alerte cedo: a lei pode exigir aviso aos afetados e à ANPD.
 
-## Corrigir
+**3. Consertar.** A correção é uma etapa urgente, em branch `fix/`, com teste que reproduz a falha, PR e CI.
 
-6. A correção é uma etapa urgente no `PLAN.md`, em branch `fix/...`, com PR e CI, mesmo sob pressão.
-
-## Depois
-
-7. Registre na seção 6 e escreva o postmortem na seção 7: linha do tempo, impacto, causa raiz, ações. Sem culpados.
-8. Cada ação vira etapa no `PLAN.md`. Solução nova entra em "Problemas conhecidos".
+**4. Aprender.** Escreva em "Histórico", no `OPERACAO.md`: o que houve, por quanto tempo, a causa e por que ninguém percebeu antes.
+Fale do sistema, não de culpados. O que evitaria a repetição vira etapa no plano.

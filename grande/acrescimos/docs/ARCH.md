@@ -1,14 +1,10 @@
-## Projeto grande: módulos e dependências permitidas
-
-| Módulo | Pode depender de | Não pode depender de | Contrato |
-|---|---|---|---|
-| <web> | <api, só pelo contrato> | <banco> | `api/<arquivo>` |
-
-Dois módulos só avançam ao mesmo tempo se o contrato entre eles estiver fechado.
-
-## Projeto grande: implantação
+## Entre os módulos
 
 ```mermaid
 flowchart LR
-  PR[PR com CI verde] --> M[main] --> H[Homologação] --> T[Versão vX.Y.Z] --> P[Produção]
+  a[Módulo A] -- contrato --> b[Módulo B]
+  b --> d[(Dados de B)]
 ```
+
+- Um módulo nunca lê os dados do outro diretamente: pede pelo contrato.
+- Dois módulos avançam ao mesmo tempo só com o contrato entre eles já combinado.

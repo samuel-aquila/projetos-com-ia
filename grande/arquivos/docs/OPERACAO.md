@@ -1,52 +1,44 @@
-# OPERACAO — ambientes, publicação e incidentes
+# Operação
 
-> Usado por `/release` e `/incidente`. Nenhuma senha aqui: só o lugar onde ela fica.
+> O que fazer quando o sistema já tem usuários. Escreva como para alguém cansado, às três da manhã. Senhas não ficam aqui, só o
+> lugar onde estão guardadas.
 
-## 1. Ambientes
+## Onde roda
 
-| Ambiente | Endereço | Como publicar | Banco | Segredos em |
-|---|---|---|---|---|
-| Homologação | <...> | <...> | dados de teste | <...> |
-| Produção | <...> | <...> | produção | <...> |
+| | Homologação | Produção |
+|---|---|---|
+| Endereço | <...> | <...> |
+| Dados | fictícios | reais |
+| Senhas guardadas em | <...> | <...> |
 
-## 2. Checklist de publicação
+## Publicar
 
-- [ ] Etapas do marco aprovadas e CI verde
-- [ ] `/revisao` sem item crítico aberto
-- [ ] Testado em homologação
-- [ ] `CHANGELOG.md` atualizado
-- [ ] Mudanças de banco compatíveis com a versão anterior
-- [ ] Backup recente, com restauração já testada
-- [ ] Rollback (seção 3) preenchido
-- [ ] Depois de publicar: testar o essencial e observar por <30 min>
+- [ ] O marco foi aprovado e revisado, sem item grave
+- [ ] Testei em homologação hoje
+- [ ] Existe cópia dos dados, e já consegui restaurar uma
+- [ ] Sei voltar atrás
+- [ ] Publicar: <comando ou caminho no painel>
+- [ ] Testei o essencial no ar e acompanhei por <tempo>
 
-## 3. Rollback
+## Voltar atrás
 
-1. Voltar à versão anterior: <comando ou passo no painel>
-2. Banco: <como reverter, ou por que não precisa>
-3. Avisar: <quem, por onde>
+1. <Como pôr a versão anterior no ar>
+2. <O que fazer com os dados criados nesse meio-tempo>
+3. <Quem avisar>
 
-## 4. Monitoramento
+## Acompanhar
 
-| O que | Onde ver | Quando alertar |
+| Sinal | Onde olhar | Preocupa quando |
 |---|---|---|
 | Erros | <...> | <...> |
-| Disponibilidade | <...> | <...> |
-| Backup | <...> | falha |
+| Fora do ar | <...> | <...> |
+| Cópia de segurança | <...> | <...> |
 
-## 5. Problemas conhecidos
+## Já vimos isto
 
-### <ex.: fila de e-mails parada>
-- **Sintoma:** <...> · **Como confirmar:** <...> · **Como resolver:** <...>
+**<Sintoma>:** <como confirmar e o que resolve>
 
-## 6. Incidentes
+## Histórico
 
-SEV1: sistema fora ou vazamento · SEV2: função importante quebrada · SEV3: incômodo contornável
-
-| Data | Severidade | Resumo | Duração |
-|---|---|---|---|
-
-## 7. Postmortems
-
-<!-- ### AAAA-MM-DD — título
-- Linha do tempo · Impacto · Causa raiz · O que funcionou e o que não · Ações (viram etapas no PLAN) -->
+| Quando | O que houve | Quanto durou | Causa | O que mudamos |
+|---|---|---|---|---|

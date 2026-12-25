@@ -34,9 +34,9 @@ não estiver, pare e diga qual comando falta.
 
 8. Escreva `docs/AMBIENTE.md`: requisitos e versões, instalação passo a passo (repetível em outro
    computador), variáveis do `.env`, como rodar o teste, problemas comuns.
-9. Atualize `.env.example` e "Comandos do projeto" no `AGENTS.md`.
+9. Atualize `.env.example` e a tabela "Rodar o projeto" do `AGENTS.md`.
 10. Diga ao humano como conferir: "rode isto" e "abra este endereço", com o resultado esperado. **Pare e espere.**
-11. Com a confirmação: commit `chore: ambiente configurado`, tag `ponto-seguro-ambiente` e `SESSION.md` com o
+11. Com a confirmação: commit `chore: ambiente configurado`, tag `restauracao-ambiente` e `SESSION.md` com o
     próximo passo `/plano`.
 
 ## Não faça

@@ -10,9 +10,9 @@
 
 ## Telas
 
-| # | Tela | Requisitos | Leva para | Imagem | Link do quadro |
+| # | Tela | Atende | Leva para | Imagem | Link do quadro |
 |---|---|---|---|---|---|
-| T01 | <Entrar> | RF01 | T02 | `prototipo/t01-entrar.png` | <link> |
+| T01 | <Entrar> | F01 | T02 | `prototipo/t01-entrar.png` | <link> |
 
 ## Comportamento
 

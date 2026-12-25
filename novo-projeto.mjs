@@ -16,7 +16,7 @@ import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 
 const KIT = path.dirname(fileURLToPath(import.meta.url));
-const TAG = "ponto-seguro-setup";
+const TAG = "restauracao-setup";
 
 function sair(msg) {
   console.error(`\nErro: ${msg}`);
@@ -25,7 +25,7 @@ function sair(msg) {
 
 function git(cwd, ...args) {
   const r = spawnSync("git", args, { cwd, encoding: "utf8" });
-  if (r.error) sair("git não encontrado. Instale o git e tente de novo.");
+  if (r.error) sair("este script precisa do git instalado.");
   return { ok: r.status === 0, out: r.stdout.trim(), err: r.stderr.trim() };
 }
 
@@ -113,7 +113,7 @@ const destino = expandir(pasta || path.join(path.dirname(KIT), slug(nome)));
 if (destino === KIT || destino.startsWith(KIT + path.sep)) sair("escolha uma pasta fora do repositório do kit.");
 if (!vazia(destino)) sair(`${destino} já existe e não está vazia. Nada foi alterado.`);
 if (!git(KIT, "config", "--global", "user.name").out || !git(KIT, "config", "--global", "user.email").out) {
-  sair('o git não sabe quem você é. Rode uma vez:\n  git config --global user.name "Seu Nome"\n  git config --global user.email "voce@exemplo.com"');
+  sair('falta dizer ao git quem assina os commits. Rode, com os seus dados:\n  git config --global user.name "Maria Silva"\n  git config --global user.email "maria@exemplo.com"');
 }
 
 // --- Montagem --------------------------------------------------------------
@@ -152,7 +152,7 @@ for (const [rel, bruto] of arquivos) {
   if (rel.startsWith(".githooks")) fs.chmodSync(alvo, 0o755);
 }
 
-const sync = spawnSync(process.execPath, [path.join(destino, "scripts", "sync-agentes.mjs")], { cwd: destino, encoding: "utf8" });
+const sync = spawnSync(process.execPath, [path.join(destino, "scripts", "sincronizar-skills.mjs")], { cwd: destino, encoding: "utf8" });
 if (sync.status !== 0) sair(`a sincronização das skills falhou:\n${sync.stdout}${sync.stderr}`);
 
 gitOuSair(destino, "init", "-q", "-b", "main");
