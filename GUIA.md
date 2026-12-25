@@ -8,11 +8,7 @@
 | **IA** | Pergunta, escreve documentos e código |
 | **Arquivos** | Guardam tudo o que importa: requisitos, decisões, onde paramos |
 
-```
-SETUP ──► ANÁLISE ──────────────────► AMBIENTE ──► CODIFICAÇÃO ─────────────► (grande) OPERAÇÃO
-          BRD ► telas (Figma) ► TRD                PLAN ► etapas ► revisão              release, incidentes
-═══════════════════ git: commit a cada passo, tag antes de risco ═══════════════════
-```
+![Visão geral do fluxo: setup, análise, protótipo, técnica, ambiente, plano, etapas, revisão e publicação](imagens/0-visao-geral.svg)
 
 - **BRD:** o quê e por quê, na língua do cliente.
 - **PROTOTIPO:** as telas aprovadas, desenhadas no Figma.
@@ -28,6 +24,8 @@ No Codex, troque `/` por `$`.
 
 ### 1. Criar e identificar
 
+![Diagrama do setup](imagens/1-setup.svg)
+
 ```bash
 node novo-projeto.mjs
 cd ../meu-app
@@ -37,6 +35,8 @@ claude            # ou a IA que preferir
 `/setup` faz poucas perguntas e preenche a identidade do projeto.
 
 ### 2. Análise: `/analise`
+
+![Diagrama da análise e do protótipo](imagens/2-analise.svg)
 
 Descreva a ideia do seu jeito, junto com o comando:
 
@@ -73,6 +73,8 @@ compatíveis em dezembro de 2026: nele, você desenha e passa o link e as imagen
 
 ### 4. Técnica: `/tecnica`
 
+![Diagrama da parte técnica e do ambiente](imagens/3-tecnica.svg)
+
 Só começa com BRD e protótipo aprovados. Define stack, dados, arquitetura e segurança. Aprove o TRD no fim.
 
 ### 5. Ambiente: `/ambiente`
@@ -82,6 +84,8 @@ instalar. Depois cria um teste que mostra se tudo funciona e escreve o `docs/AMB
 computador.
 
 ### 6. Plano: `/plano`
+
+![Diagrama da codificação](imagens/4-codificacao.svg)
 
 Divide o trabalho. Confira se cada marco entrega algo que você consegue usar e aprove.
 
@@ -113,6 +117,8 @@ configuração do Claude Code em `.claude/settings.json` e um hook do git que ap
 mantidos. Clonou o projeto em outro computador? Rode `git config core.hooksPath .githooks`.
 
 ## Projeto grande, trabalhando só
+
+![Diagrama do projeto grande](imagens/5-projeto-grande.svg)
 
 **UX e segurança primeiro.** A análise começa por `docs/UX-SEGURANCA.md`: jornadas, dados sensíveis e permissões. Depois
 vêm o BRD, as telas, as ameaças e só então a stack.

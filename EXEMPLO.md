@@ -5,6 +5,8 @@ vão variar. A explicação de cada passo está no [GUIA.md](GUIA.md).
 
 ## Resumo dos comandos
 
+![Visão geral do fluxo: setup, análise, protótipo, técnica, ambiente, plano, etapas, revisão e publicação](imagens/0-visao-geral.svg)
+
 | # | Passo | Você digita | Sai | Você aprova? |
 |---|---|---|---|---|
 | 0 | Criar | `node novo-projeto.mjs` | Pasta do projeto com git | — |
@@ -36,6 +38,8 @@ claude
 
 ### 1. Setup
 
+![Diagrama do setup](imagens/1-setup.svg)
+
 ```text
 /setup
 ```
@@ -47,6 +51,8 @@ claude
 **Confira:** abra o `AGENTS.md` e veja se nome e resumo estão certos.
 
 ### 2. Análise
+
+![Diagrama da análise e do protótipo](imagens/2-analise.svg)
 
 ```text
 /analise
@@ -100,6 +106,8 @@ Mostre as telas ao João. Quando ele gostar:
 
 ### 4. Técnica
 
+![Diagrama da parte técnica e do ambiente](imagens/3-tecnica.svg)
+
 ```text
 /tecnica
 Quero gastar pouco com hospedagem. Conheço um pouco de JavaScript.
@@ -124,6 +132,8 @@ Quero gastar pouco com hospedagem. Conheço um pouco de JavaScript.
 > **Você:** Apareceram os 3.
 
 ### 6. Plano
+
+![Diagrama da codificação](imagens/4-codificacao.svg)
 
 ```text
 /plano
@@ -205,6 +215,8 @@ para replanejar e `/etapa`.
 ---
 
 ## O que muda num projeto grande
+
+![Diagrama do projeto grande](imagens/5-projeto-grande.svg)
 
 ```bash
 node novo-projeto.mjs "Rede de Barbearias" --grande

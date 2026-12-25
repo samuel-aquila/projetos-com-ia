@@ -1,8 +1,0 @@
-# Material de origem e registro da conversa: só neste computador
-/contexto/
-
-.env
-node_modules/
-*.log
-.DS_Store
-.claude/settings.local.json
