@@ -1,6 +1,6 @@
 # TRD — Technical Requirements Document (requisitos técnicos)
 
-> Responde **como** o BRD será construído. Gerado por `/tecnica` depois do BRD aprovado.
+> Responde **como** o BRD será construído. Gerado por `/tecnica` depois do BRD e do protótipo aprovados.
 > Toda escolha relevante aqui tem um ADR correspondente em `docs/decisions/`.
 
 **Status:** rascunho <!-- rascunho | aprovado em AAAA-MM-DD por <quem>. O /ambiente e o /plano só começam com "aprovado". -->

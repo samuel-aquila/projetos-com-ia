@@ -33,9 +33,9 @@ Aja como analista de sistemas. Aqui não se fala de tecnologia: isso é do `/tec
 8. Ajuste o BRD e a tabela de versões. Se o escopo mudou, faça outra rodada curta.
 9. Pergunte claramente se o BRD está aprovado. **Só com o "sim":** mude o `**Status:**` para
    `aprovado em AAAA-MM-DD por <quem>`, commit `docs: BRD v1 aprovado` e `SESSION.md` com o próximo passo
-   `/tecnica`.
+   `/prototipo`.
 
 ## Não faça
 
-- Não sugira linguagem, framework ou banco. Se o humano citar um, anote em "Pendências" para a fase técnica.
+- Não sugira linguagem, framework ou banco. Telas são do `/prototipo`. Se o humano citar um, anote em "Pendências" para a fase técnica.
 - Não transforme suposição em requisito sem marcar como pendência. Não escreva código.

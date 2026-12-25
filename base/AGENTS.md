@@ -9,7 +9,7 @@
 - **Em uma linha:** <o que é, para quem e qual problema resolve>
 - **Porte:** {{PORTE}}
 - **Stack:** <preencher depois do TRD>
-- **Fase atual:** Setup <!-- Setup | Análise | Análise técnica | Ambiente | Planejamento | Codificação | Revisão | Operação -->
+- **Fase atual:** Setup <!-- Setup | Análise | Protótipo | Análise técnica | Ambiente | Planejamento | Codificação | Revisão | Operação -->
 
 ## Ao iniciar QUALQUER conversa (obrigatório)
 
@@ -25,6 +25,7 @@
 | `docs/CONTEXT.md` | Visão geral, escopo, glossário | `/analise` |
 | `docs/SESSION.md` | Onde paramos e próximo passo | `/sessao` |
 | `docs/BRD.md` | Requisitos de negócio: o quê e por quê | `/analise` |
+| `docs/PROTOTIPO.md`, `docs/prototipo/` | Telas aprovadas: imagens, comportamento, visual | `/prototipo` |
 | `docs/TRD.md` | Requisitos técnicos: como | `/tecnica` |
 | `docs/ARCH.md` | Arquitetura, pastas, camadas | `/tecnica`, `/etapa` |
 | `docs/AMBIENTE.md` | Como instalar e conferir o ambiente | `/ambiente` (cria o arquivo) |
@@ -36,13 +37,14 @@
 
 ## Comandos do fluxo
 
-Ordem: setup → análise → técnica → ambiente → plano → etapas → revisão.
+Ordem: setup → análise → protótipo → técnica → ambiente → plano → etapas → revisão.
 
 | Comando | O que faz |
 |---|---|
 | `/setup` | Preenche a identidade do projeto e confere a estrutura |
 | `/analise` | Perguntas sobre a ideia → `BRD.md` |
-| `/tecnica` | Perguntas técnicas → `TRD.md`, `ARCH.md`, ADRs. Exige BRD aprovado |
+| `/prototipo` | Telas no Figma, antes do código → `PROTOTIPO.md`. Exige BRD aprovado |
+| `/tecnica` | Perguntas técnicas → `TRD.md`, `ARCH.md`, ADRs. Exige BRD e protótipo aprovados |
 | `/ambiente` | Confere e prepara o computador, com teste de status. Exige BRD e TRD aprovados |
 | `/plano` | Divide o trabalho em marcos e etapas → `PLAN.md` |
 | `/etapa` | Implementa, testa e versiona as etapas |
@@ -56,7 +58,7 @@ No Codex, use `$nome` no lugar de `/nome`.
 
 - **Pergunte antes de supor.** Use as perguntas interativas da ferramenta, se ela tiver; senão, numere-as.
   Ofereça opções e uma sugestão. Não invente requisito.
-- **Só um humano aprova.** Nunca mude o status de BRD, TRD ou marco para "aprovado" sem ele dizer isso.
+- **Só um humano aprova.** Nunca mude o status de BRD, protótipo, TRD ou marco para "aprovado" sem ele dizer isso.
 - **Nada fora do escopo.** Ideia nova vai para "Ideias futuras" no `PLAN.md`.
 - **Os documentos mandam.** Se o código precisar divergir de BRD, TRD ou ARCH, pare e avise.
 - **Decisão relevante vira ADR** em `docs/decisions/`.
@@ -81,6 +83,8 @@ passar e você não conseguir resolver, ou se faltar uma decisão do humano.
 
 ## Versionamento
 
+- **Autoria só do humano.** Use a identidade do git já configurada. Nunca acrescente `Co-Authored-By`, "Generated with"
+  ou qualquer menção à IA em commits, PRs ou tags. O hook em `.githooks/` remove o que escapar dos commits.
 - Commits pequenos com prefixo: `feat`, `fix`, `docs`, `refactor`, `test`, `chore`.
   Ex.: `feat(etapa-03): cadastro de clientes`.
 - Antes de mudança arriscada: `git tag ponto-seguro-<descricao>`.

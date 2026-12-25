@@ -5,7 +5,7 @@ description: Transforma BRD, TRD e ARCH em um docs/PLAN.md com marcos e etapas p
 
 # Divisão em etapas → PLAN.md
 
-**Portão:** BRD e TRD com status "aprovado". Se `docs/AMBIENTE.md` não existir, avise e sugira `/ambiente`
+**Portão:** BRD e TRD com status "aprovado"; protótipo "aprovado" ou "não se aplica". Se `docs/AMBIENTE.md` não existir, avise e sugira `/ambiente`
 antes de continuar.
 
 ## Regras
@@ -18,7 +18,7 @@ antes de continuar.
 
 ## Passos
 
-1. Leia os três documentos. Contradição ou lacuna: pergunte antes de planejar.
+1. Leia os três documentos e o `PROTOTIPO.md`. Cada etapa com interface cita as telas (T01...) que entrega. Contradição ou lacuna: pergunte antes de planejar.
 2. Preencha `docs/PLAN.md`: marcos, tabela de etapas e uma seção por etapa com objetivo, entregas e
    critérios de aceite.
 3. Mostre as tabelas, diga onde você vai parar para aprovação e pergunte: "Posso começar?"

@@ -4,7 +4,7 @@
 
 Antes de escolher a stack (passo 3):
 1. Preencha a **parte 2** de `docs/UX-SEGURANCA.md`: ameaças dos fluxos críticos e como evitar cada uma.
-2. Use as jornadas e as ameaças como critérios de comparação da stack.
+2. Use as jornadas, as telas e as ameaças como critérios de comparação da stack.
 
 Além do TRD e do ARCH:
 - divida o sistema em módulos e registre-os no `CONTEXT.md` e no `ARCH.md`. Prefira poucos: uma pessoa só mantém tudo;

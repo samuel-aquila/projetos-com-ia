@@ -31,6 +31,7 @@
 | Doc | Estado | Última atualização |
 |---|---|---|
 | `BRD.md` | rascunho / aprovado | <data> |
+| `PROTOTIPO.md` | rascunho / aprovado / não se aplica | <data> |
 | `TRD.md` | rascunho / aprovado | <data> |
 | `ARCH.md` | rascunho / aprovado | <data> |
 | `PLAN.md` | <n> de <total> etapas concluídas | <data> |

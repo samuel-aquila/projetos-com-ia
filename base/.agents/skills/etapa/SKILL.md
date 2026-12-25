@@ -10,13 +10,14 @@ description: Implementa as etapas do docs/PLAN.md com testes e versionamento, re
 ## Preparar
 
 1. Leia `SESSION.md`, `PLAN.md`, `ARCH.md` e só os trechos de BRD e TRD citados pela etapa.
+   Se ela tem telas, leia as delas no `PROTOTIPO.md` e veja as imagens. Abra o Figma só se isso não bastar.
 2. Escolha a etapa: o número informado ou a primeira "em andamento" ou "pendente". Confira "Depende de".
 3. Rode `git status`. Alteração que não é sua: pare e pergunte.
 4. Diga em até 5 linhas o que vai fazer. Marque a etapa "em andamento".
 
 ## Fazer
 
-5. Implemente **somente** o escopo da etapa, seguindo o `ARCH.md`.
+5. Implemente **somente** o escopo da etapa, seguindo o `ARCH.md` e as telas aprovadas.
 6. Escreva testes para as regras de negócio envolvidas.
 7. Rode testes e lint (comandos do `AGENTS.md`) e corrija até passar. Nunca enfraqueça um teste para isso.
 8. Revise o próprio diff: código morto, segredo exposto, entrada sem validação.
@@ -42,4 +43,4 @@ description: Implementa as etapas do docs/PLAN.md com testes e versionamento, re
 
 - Não passe de um ponto de parada sem aprovação.
 - Não "aproveite para melhorar" fora do escopo: anote em "Ideias futuras".
-- Não altere BRD, TRD ou ARCH para caber no código sem perguntar.
+- Não altere BRD, protótipo, TRD ou ARCH para caber no código sem perguntar.

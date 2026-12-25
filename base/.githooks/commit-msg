@@ -1,0 +1,8 @@
+#!/bin/sh
+# Commits levam só o nome de quem trabalha no projeto: remove as assinaturas que as IAs acrescentam.
+# Coautores humanos são mantidos. Ativado por: git config core.hooksPath .githooks
+padrao='^co-authored-by:.*(claude (code|opus|sonnet|haiku|fable)|@anthropic\.com|@openai\.com|codex|@cursor\.com|copilot|gemini|antigravity)|^claude-session:|generated with .*(claude|codex|cursor|copilot|gemini|antigravity)'
+tmp="$1.limpo"
+grep -viE "$padrao" "$1" > "$tmp"
+[ $? -le 1 ] && cat "$tmp" > "$1"
+rm -f "$tmp"

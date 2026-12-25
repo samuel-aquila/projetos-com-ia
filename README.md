@@ -25,7 +25,8 @@ para a internet.
 
 Depois, abra a IA na pasta do projeto e digite `/setup` (no Codex, `$setup`).
 
-**O passo a passo completo está no [GUIA.md](GUIA.md).**
+**Veja um projeto inteiro, com todos os comandos, no [EXEMPLO.md](EXEMPLO.md).** A explicação de cada passo está no
+[GUIA.md](GUIA.md).
 
 ## Pequeno ou grande?
 

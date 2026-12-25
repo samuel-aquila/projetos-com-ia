@@ -149,12 +149,14 @@ for (const [rel, bruto] of arquivos) {
   const alvo = path.join(destino, rel);
   fs.mkdirSync(path.dirname(alvo), { recursive: true });
   fs.writeFileSync(alvo, txt);
+  if (rel.startsWith(".githooks")) fs.chmodSync(alvo, 0o755);
 }
 
 const sync = spawnSync(process.execPath, [path.join(destino, "scripts", "sync-agentes.mjs")], { cwd: destino, encoding: "utf8" });
 if (sync.status !== 0) sair(`a sincronização das skills falhou:\n${sync.stdout}${sync.stderr}`);
 
 gitOuSair(destino, "init", "-q", "-b", "main");
+gitOuSair(destino, "config", "core.hooksPath", ".githooks"); // tira a assinatura das IAs dos commits
 gitOuSair(destino, "add", "-A");
 gitOuSair(destino, "commit", "-q", "-m", "chore: estrutura inicial do projeto");
 gitOuSair(destino, "tag", TAG);

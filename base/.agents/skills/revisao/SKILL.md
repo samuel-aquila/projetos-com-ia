@@ -11,6 +11,7 @@ Leia no BRD os perfis e dados pessoais, no TRD a segurança, e o código do marc
 de dependências da stack, se existir. Ignore itens que não se aplicam ao tipo de projeto.
 
 **UX**
+- As telas seguem o `PROTOTIPO.md`, inclusive nos estados de vazio, carregando e erro.
 - Os fluxos "M" funcionam do começo ao fim sem ajuda.
 - Erros dizem o que aconteceu e o que fazer. Há estados de carregando, vazio e erro.
 - Ação destrutiva pede confirmação ou pode ser desfeita.
