@@ -61,15 +61,13 @@ Na dúvida, comece pequeno.
 
 As mudanças valem para os próximos projetos; os já criados não se alteram.
 
-### Dar acesso a alguém
+## Licença e créditos
 
-O repositório é privado. No GitHub: **Settings → Collaborators → Add people**.
-
-## Créditos
+[MIT](LICENSE) © 2026 Samuel Aquila, com partes © 2026 Isac Ghilardi.
 
 - Fluxo Setup → Análise → Codificação e a etapa de preparar o ambiente: palestra de **Gustavo Guanabara** na Campus
   Party, em 22/11/2026. Os diagramas foram redesenhados a partir
   dos slides dele. Este repositório não é oficial nem ligado a ele.
 - Adaptado de [fluxo-de-projeto-com-ia](https://github.com/isacGhilardi/fluxo-de-projeto-com-ia), de **Isac Ghilardi**
-  (commit `a4530d9`), sob a [licença MIT](LICENSE). Cada projeto criado leva uma cópia dela em
+  (commit `a4530d9`), também MIT. Cada projeto criado leva uma cópia dela em
   `.agents/LICENCA-DO-KIT.txt`; ela cobre os arquivos do kit, não o código que você escrever.

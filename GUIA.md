@@ -171,8 +171,6 @@ Fora do kit por enquanto. Os pontos de encaixe:
   e o PR a fecharia.
 - **Projetos que já existem:** o script só cria projetos novos. A adoção é feita à parte, projeto por projeto.
 
-O kit do Isac tem guias prontos de memória e de issues que servem de partida.
-
 ## Problemas comuns
 
 | Problema | Solução |
