@@ -51,7 +51,7 @@ As skills ficam em `.agents/skills/`. As versões em `.claude/skills/` e `.agent
 |---|---|---|
 | `/setup` | Identificar o projeto | — |
 | `/analise` | Levantar os requisitos do negócio | — |
-| `/prototipo` | Desenhar as telas no Figma | BRD aprovado |
+| `/prototipo` | Desenhar as telas | BRD aprovado |
 | `/tecnica` | Definir tecnologia e estrutura | BRD e protótipo aprovados |
 | `/ambiente` | Deixar o computador pronto e testado | BRD e TRD aprovados |
 | `/plano` | Dividir em marcos e etapas | TRD aprovado |

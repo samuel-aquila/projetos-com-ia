@@ -1,18 +1,19 @@
 # PROTOTIPO — telas aprovadas
 
-> Gerado por `/prototipo` depois do BRD. Guarda o necessário para codificar sem abrir o Figma.
+> Gerado por `/prototipo` depois do BRD. Guarda o necessário para codificar sem abrir a ferramenta de design.
 > Se o código e este documento divergirem, vale o que foi aprovado aqui.
 
 **Status:** rascunho <!-- rascunho | aprovado em AAAA-MM-DD por <quem> | não se aplica — <motivo>. O /tecnica só começa com um dos dois últimos. -->
 
-- **Arquivo no Figma:** <link>
+- **Feito em:** <ferramenta ou HTML>
+- **Onde abrir:** <link ou caminho>
 - **Prioridade:** <celular | computador>
 
 ## Telas
 
-| # | Tela | Atende | Leva para | Imagem | Link do quadro |
+| # | Tela | Atende | Leva para | Imagem | Onde ver |
 |---|---|---|---|---|---|
-| T01 | <Entrar> | F01 | T02 | `prototipo/t01-entrar.png` | <link> |
+| T01 | <Entrar> | F01 | T02 | `prototipo/t01-entrar.png` | <link ou arquivo> |
 
 ## Comportamento
 

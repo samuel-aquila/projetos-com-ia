@@ -1,9 +1,9 @@
 ---
 name: prototipo
-description: Prototipa as telas no Figma a partir do BRD aprovado, antes de qualquer decisão técnica ou código, e registra as telas aprovadas em docs/PROTOTIPO.md. Use quando pedirem /prototipo, depois que o BRD for aprovado, ao trazerem um link do Figma ou quando uma tela precisar mudar.
+description: Prototipa as telas a partir do BRD aprovado, antes de qualquer decisão técnica ou código, e registra as telas aprovadas em docs/PROTOTIPO.md. Use quando pedirem /prototipo, depois que o BRD for aprovado, ao trazerem um design pronto ou quando uma tela precisar mudar.
 ---
 
-# Protótipo das telas → Figma + PROTOTIPO.md
+# Protótipo das telas
 
 **Portão:** o `**Status:**` do `docs/BRD.md` precisa começar com "aprovado". Senão, pare e sugira `/analise`.
 
@@ -17,14 +17,13 @@ description: Prototipa as telas no Figma a partir do BRD aprovado, antes de qual
 3. Pergunte só o que faltar: celular ou computador primeiro, marca e cores, referências de que gosta, design já existente.
 4. Mostre a lista. **Pare e espere** o "sim" antes de desenhar.
 
-## 2. Conectar o Figma
+## 2. Escolher onde desenhar
 
-5. Veja se as ferramentas do Figma estão disponíveis nesta conversa. Se não, explique como conectar e espere. O login
-   e a instalação são do humano:
-   - Claude Code: `claude plugin install figma@claude-plugins-official`, reiniciar e autenticar em `/plugin`;
-   - outras: https://developers.figma.com/docs/figma-mcp-server/
-6. Sem conexão, ou se a ferramenta não for compatível, o humano desenha no Figma a partir da lista e traz o link e as
-   imagens exportadas. O resto do processo é igual.
+5. Use o melhor recurso que **você** tem nesta conversa, nesta ordem, e diga ao humano qual será:
+   - a ferramenta que ele pedir ou que já usa;
+   - a ferramenta de design da sua própria plataforma ou uma já conectada;
+   - sem nenhuma: páginas HTML simples em `docs/prototipo/`, que abrem direto no navegador, sem instalar nada.
+6. O humano também pode desenhar por conta própria e trazer o link ou as imagens. O resto do processo é igual.
 
 ## 3. Desenhar
 
@@ -32,22 +31,19 @@ description: Prototipa as telas no Figma a partir do BRD aprovado, antes de qual
 8. Depois do ok: defina cores, tipografia, espaçamentos e componentes reutilizáveis, e só então as telas finais.
 9. Inclua os estados de vazio, carregando, erro e sucesso, e a versão de celular, se fizer parte do escopo.
 10. Use textos reais em português e dados fictícios. Ícones no lugar de emojis. Confira contraste e tamanho dos botões.
-11. Crie o arquivo nos rascunhos do humano, ou no arquivo que ele indicar. Não apague nem altere o que já existia nele.
-
-**Economize leituras:** o plano gratuito do Figma tem um limite mensal baixo. Leia uma tela por vez, pelo link do quadro,
-e só quando precisar. Se o limite acabar, avise; não sugira pagar como único caminho.
+11. Se o humano indicar um arquivo que já existe, não apague nem altere o que havia nele.
 
 ## 4. Aprovar e registrar
 
-12. Entregue o link e peça que o humano percorra cada jornada, com o cliente se houver. Ajuste até ele aprovar.
+12. Entregue o link ou o caminho para abrir e peça que o humano percorra cada jornada, com o cliente se houver. Ajuste até ele aprovar.
 13. Preencha o `docs/PROTOTIPO.md` e salve a imagem de cada tela em `docs/prototipo/`. Esse registro precisa bastar para
-    codificar **sem** abrir o Figma.
+    codificar **sem** abrir a ferramenta de design, até por outra IA. Não consegue salvar a imagem? Peça ao humano.
 14. Mudou alguma funcionalidade? Atualize o BRD, com aprovação.
 15. **Só com o "sim":** mude o `**Status:**` para "aprovado em AAAA-MM-DD por <quem>", commit `docs: protótipo aprovado` e
     `SESSION.md` com o próximo passo `/tecnica`.
 
 ## Não faça
 
-- Não escreva código da aplicação nem escolha framework.
+- Não escreva código da aplicação nem escolha framework. Um protótipo em HTML é descartável: não vira a base do projeto.
 - Não crie tela ou função que não esteja no BRD: sugira em "Ideias" no `PROTOTIPO.md`.
-- Não compartilhe o arquivo nem mude as permissões dele no Figma.
+- Não deixe o protótipo visível para outras pessoas sem o humano pedir.

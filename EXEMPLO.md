@@ -12,7 +12,7 @@ vão variar. A explicação de cada passo está no [GUIA.md](GUIA.md).
 | 0 | Criar | `node novo-projeto.mjs` | Pasta do projeto com git | — |
 | 1 | Setup | `/setup` | `AGENTS.md` e `CONTEXT.md` preenchidos | confere |
 | 2 | Análise | `/analise` + a ideia | `BRD.md` | **sim** |
-| 3 | Protótipo | `/prototipo` | Telas no Figma, `PROTOTIPO.md` | **sim** |
+| 3 | Protótipo | `/prototipo` | Telas e `PROTOTIPO.md` | **sim** |
 | 4 | Técnica | `/tecnica` | `TRD.md`, `ARCH.md`, decisões | **sim** |
 | 5 | Ambiente | `/ambiente` | Computador pronto, `AMBIENTE.md` | **sim** |
 | 6 | Plano | `/plano` | `PLAN.md` com marcos e etapas | **sim** |
@@ -80,14 +80,6 @@ Falei com o João: cancelamento até 3 h antes, e ele quer bloquear o horário d
 
 ### 3. Protótipo
 
-Só na primeira vez neste computador, conecte o Figma pelo terminal, reinicie o Claude Code e autorize em `/plugin`:
-
-```bash
-claude plugin install figma@claude-plugins-official
-```
-
-Depois:
-
 ```text
 /prototipo
 ```
@@ -96,7 +88,7 @@ Depois:
 >
 > **Você:** Pode. Celular primeiro, cores escuras.
 >
-> **IA:** Esboço em cinza pronto: \<link\>. Posso aplicar o visual?
+> **IA:** Esboço em cinza pronto, abra aqui: \<link ou arquivo\>. Posso aplicar o visual?
 >
 > **Você:** Na T01, mostre só os horários livres. De resto, pode.
 

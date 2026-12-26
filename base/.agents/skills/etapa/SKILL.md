@@ -10,7 +10,7 @@ description: Codifica as etapas do docs/PLAN.md, com testes e um commit por etap
 ## Uma etapa
 
 1. **Situe-se.** Leia a etapa e só os pedaços da especificação que ela cita. As telas estão em `docs/PROTOTIPO.md`, com imagens;
-   o Figma só se faltar algo. Mudança não salva que você não fez? Pergunte de quem é.
+   o protótipo original só se faltar algo. Mudança não salva que você não fez? Pergunte de quem é.
 2. **Anuncie** em duas ou três frases o que vai construir e passe a etapa para "fazendo".
 3. **Construa** apenas isso, no lugar que o `ARCH.md` manda e com a aparência aprovada.
 4. **Prove.** Escreva testes para as regras (R01...) desta etapa e rode todos. Teste vermelho se resolve no código, não

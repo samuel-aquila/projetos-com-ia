@@ -11,7 +11,7 @@
 ![Visão geral do fluxo: setup, análise, protótipo, técnica, ambiente, plano, etapas, revisão e publicação](imagens/0-visao-geral.svg)
 
 - **BRD:** as regras do negócio, em palavras que o cliente entende.
-- **PROTOTIPO:** as telas aprovadas, desenhadas no Figma.
+- **PROTOTIPO:** as telas aprovadas, com imagens.
 - **TRD:** a tecnologia, os dados e a estrutura.
 - **PLAN:** marcos (entregas utilizáveis) divididos em etapas pequenas.
 - **Decisões:** um arquivo curto para cada escolha importante, com o motivo.
@@ -55,21 +55,13 @@ retorno. **Projeto pessoal:** você responde. No fim, diga claramente que aprova
 
 ### 3. Protótipo: `/prototipo`
 
-Só começa com o BRD aprovado. A IA lista as telas, desenha primeiro um esboço em cinza e, com o seu ok, a versão final no
-Figma. Aprove percorrendo cada jornada, com o cliente se houver. Projeto sem telas pula este passo.
+Só começa com o BRD aprovado. A IA lista as telas, desenha primeiro um esboço em cinza e, com o seu ok, a versão final. Aprove
+percorrendo cada jornada, com o cliente se houver. Projeto sem telas pula este passo.
 
-**Conectar o Figma** (uma vez por computador). No Claude Code:
+Cada IA desenha com o recurso que tiver: a ferramenta de design dela, uma que você já usa e conectou, ou páginas HTML que
+abrem no navegador. Tem preferência? Diga junto com o comando.
 
-```bash
-claude plugin install figma@claude-plugins-official
-```
-
-Reinicie, digite `/plugin`, abra **Installed**, escolha `figma` e autorize no navegador. Codex e Cursor também conectam; veja
-a [página oficial](https://developers.figma.com/docs/figma-mcp-server/). O Antigravity não estava na lista de ferramentas
-compatíveis em dezembro de 2026: nele, você desenha e passa o link e as imagens.
-
-**Plano gratuito:** até 20 leituras por mês pela IA. Por isso as telas aprovadas ficam salvas em `docs/PROTOTIPO.md` e
-`docs/prototipo/`, e a codificação não precisa abrir o Figma.
+As telas aprovadas ficam salvas em `docs/PROTOTIPO.md` e `docs/prototipo/`, então outra IA consegue codificar a partir delas.
 
 ### 4. Técnica: `/tecnica`
 
